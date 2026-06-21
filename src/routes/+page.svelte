@@ -1,158 +1,108 @@
 <script lang="ts">
-    import { onMount } from 'svelte';
     import type { PageData } from './$types';
     
     let { data }: { data: PageData } = $props();
     
-    let atContainer: HTMLDivElement;
-    let liContainer: HTMLDivElement;
-    let diffContainer: HTMLDivElement;
+    const initialLawId = data.database[0]?.id;
+    let selectedLawId = $state(initialLawId);
+    let showDiff = $state(true);
     
-    let activeScrollSide: 'at' | 'li' | 'diff' | null = $state(null); 
-
-    onMount(() => {
-        if (!atContainer || !liContainer || !diffContainer) return;
-
-        const syncScroll = (entries: IntersectionObserverEntry[], targets: HTMLDivElement[], allowedSide: 'at' | 'li' | 'diff') => {
-            if (activeScrollSide !== allowedSide) return;
-
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const paraId = (entry.target as HTMLElement).dataset.id;
-                    if (!paraId) return;
-
-                    targets.forEach(targetContainer => {
-                        const counterpart = targetContainer.querySelector(`[data-id="${paraId}"]`);
-                        if (counterpart) {
-                            counterpart.scrollIntoView({ 
-                                behavior: 'smooth', 
-                                block: 'start' 
-                            });
-                        }
-                    });
-                }
-            });
-        };
-
-        const observerOptions = { rootMargin: '-10% 0px -80% 0px', threshold: 0 };
-
-        const atObserver = new IntersectionObserver(e => syncScroll(e, [liContainer, diffContainer], 'at'), { ...observerOptions, root: atContainer });
-        const liObserver = new IntersectionObserver(e => syncScroll(e, [atContainer, diffContainer], 'li'), { ...observerOptions, root: liContainer });
-        const diffObserver = new IntersectionObserver(e => syncScroll(e, [atContainer, liContainer], 'diff'), { ...observerOptions, root: diffContainer });
-
-        atContainer.querySelectorAll('.law-block').forEach(p => atObserver.observe(p));
-        liContainer.querySelectorAll('.law-block').forEach(p => liObserver.observe(p));
-        diffContainer.querySelectorAll('.law-block').forEach(p => diffObserver.observe(p));
-
-        return () => {
-            atObserver.disconnect();
-            liObserver.disconnect();
-            diffObserver.disconnect();
-        };
-    });
+    let activeLaw = $derived(data.database.find(l => l.id === selectedLawId) || data.database[0]);
 </script>
 
-<div class="flex flex-col h-screen">
-    <header class="bg-slate-900 text-white p-4 shadow-md flex justify-between items-center z-20">
-        <h1 class="text-xl font-bold tracking-wide">LegalDiff <span class="text-slate-400 font-normal">Tri-Pane</span></h1>
-        <div class="flex gap-6 text-sm font-medium">
-            <span class="flex items-center gap-2">
-                <span class="text-red-400 line-through">Ghost Deletion (AT)</span>
-            </span>
-            <span class="flex items-center gap-2">
-                <span class="border-b-[2px] border-green-400 text-green-300">Insertion (LI)</span>
-            </span>
+<div class="flex flex-col h-screen bg-gray-100 overflow-hidden">
+    
+    <header class="bg-slate-900 text-white p-4 shadow-md flex justify-between items-center z-30 shrink-0">
+        <div class="flex items-center gap-6">
+            <h1 class="text-xl font-bold tracking-wide">LegalDiff</h1>
+            <select 
+                bind:value={selectedLawId} 
+                class="bg-slate-800 border border-slate-700 text-white text-sm rounded focus:ring-green-500 focus:border-green-500 block px-3 py-1.5 cursor-pointer font-medium outline-none"
+            >
+                {#each data.database as law}
+                    <option value={law.id}>{law.id} - {law.title}</option>
+                {/each}
+            </select>
+        </div>
+        <div class="flex items-center gap-6 text-sm font-medium">
+            {#if showDiff}
+                <span class="flex items-center gap-2 text-red-400 line-through">Ghost Deletion (AT)</span>
+                <span class="flex items-center gap-2 border-r border-slate-700 pr-6 border-b-[2px] border-green-400 text-green-300">Insertion (LI)</span>
+            {/if}
+            <button 
+                onclick={() => showDiff = !showDiff}
+                class="hover:text-green-300 transition-colors bg-slate-800 px-4 py-1.5 rounded border border-slate-700 hover:border-slate-500 cursor-pointer"
+            >
+                {showDiff ? 'Diff-Ansicht ausblenden' : 'Diff-Ansicht einblenden'}
+            </button>
         </div>
     </header>
 
-    <div class="grid grid-cols-12 flex-1 overflow-hidden bg-gray-100 gap-[1px]">
+    <div class="flex-1 overflow-y-auto relative w-full scroll-smooth">
         
-        <div 
-            bind:this={atContainer}
-            onmouseenter={() => activeScrollSide = 'at'}
-            ontouchstart={() => activeScrollSide = 'at'}
-            class="col-span-3 overflow-y-auto p-6 bg-white scroll-smooth"
-        >
-            <div class="max-w-full mx-auto space-y-12 pb-[50vh]">
-                <h2 class="text-lg font-bold text-gray-400 mb-8 sticky top-0 bg-white/95 backdrop-blur py-3 border-b border-gray-100 z-10">
-                    Österreich
-                </h2>
-                {#each data.laws as law}
-                    <div data-id={law.id} class="law-block scroll-mt-20">
-                        <h3 class="font-bold text-sm text-slate-700 mb-2">{law.title}</h3>
-                        <p class="text-slate-500 leading-relaxed text-sm">
-                            {law.textAt}
-                        </p>
-                    </div>
-                {/each}
+        <div class="grid grid-cols-12 sticky top-0 z-20 bg-slate-100/95 backdrop-blur shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] border-b border-gray-300">
+            <div class="{showDiff ? 'col-span-3' : 'col-span-6'} p-4 font-bold text-slate-500 uppercase tracking-wider text-xs border-r border-gray-200">
+                Österreich ({activeLaw.id})
             </div>
+            <div class="{showDiff ? 'col-span-3' : 'col-span-6'} p-4 font-bold text-slate-500 uppercase tracking-wider text-xs border-r border-gray-200">
+                Liechtenstein ({activeLaw.id})
+            </div>
+            {#if showDiff}
+                <div class="col-span-6 p-4 font-bold text-slate-800 uppercase tracking-wider text-xs">
+                    Materielle Abweichung
+                </div>
+            {/if}
         </div>
 
-        <div 
-            bind:this={liContainer}
-            onmouseenter={() => activeScrollSide = 'li'}
-            ontouchstart={() => activeScrollSide = 'li'}
-            class="col-span-3 overflow-y-auto p-6 bg-slate-50 scroll-smooth"
-        >
-            <div class="max-w-full mx-auto space-y-12 pb-[50vh]">
-                <h2 class="text-lg font-bold text-gray-400 mb-8 sticky top-0 bg-slate-50/95 backdrop-blur py-3 border-b border-gray-200 z-10">
-                    Liechtenstein
-                </h2>
-                {#each data.laws as law}
-                    <div data-id={law.id} class="law-block scroll-mt-20">
-                        <h3 class="font-bold text-sm text-slate-700 mb-2">{law.title}</h3>
-                        <p class="text-slate-500 leading-relaxed text-sm">
-                            {law.textLi}
-                        </p>
-                    </div>
-                {/each}
-            </div>
-        </div>
-
-        <div 
-            bind:this={diffContainer}
-            onmouseenter={() => activeScrollSide = 'diff'}
-            ontouchstart={() => activeScrollSide = 'diff'}
-            class="col-span-6 overflow-y-auto p-10 bg-white shadow-[-10px_0_15px_-3px_rgba(0,0,0,0.05)] z-10 scroll-smooth"
-        >
-            <div class="max-w-3xl mx-auto space-y-16 pb-[50vh]">
-                <h2 class="text-2xl font-bold text-slate-800 mb-8 sticky top-0 bg-white/95 backdrop-blur py-4 border-b border-gray-200 z-10 flex justify-between items-center">
-                    <span>Vergleich</span>
-                    <span class="text-sm font-normal text-slate-400 tracking-wide">Hover über Text für Details</span>
-                </h2>
-                
-                {#each data.laws as law}
-                    <div 
-                        data-id={law.id} 
-                        class="law-block scroll-mt-24 transition-all duration-500 group {law.stats.isIdentical ? 'opacity-40 hover:opacity-100 grayscale' : ''}"
-                    >
-                        <div class="flex items-center justify-between mb-4">
-                            <h3 class="font-bold text-xl text-slate-900">{law.title}</h3>
-                            
-                            {#if !law.stats.isIdentical}
-                                <div class="flex gap-2 text-sm font-mono font-bold bg-slate-100 px-3 py-1 rounded-full border border-slate-200">
-                                    {#if law.stats.addedWords > 0}
-                                        <span class="text-green-600">+{law.stats.addedWords}</span>
-                                    {/if}
-                                    {#if law.stats.addedWords > 0 && law.stats.deletedWords > 0}
-                                        <span class="text-slate-300">|</span>
-                                    {/if}
-                                    {#if law.stats.deletedWords > 0}
-                                        <span class="text-red-500">-{law.stats.deletedWords}</span>
-                                    {/if}
-                                </div>
-                            {:else}
-                                <span class="text-xs font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-3 py-1 rounded-full">Identisch</span>
-                            {/if}
+        {#key activeLaw.id}
+            <div class="flex flex-col bg-white">
+                {#each activeLaw.paragraphs as para (para.id)}
+                    <div class="grid grid-cols-12 border-b border-gray-200 hover:bg-slate-50/50 transition-colors law-row">
+                        
+                        <div class="{showDiff ? 'col-span-3' : 'col-span-6'} p-6 border-r border-gray-200">
+                            <h3 class="font-bold text-sm text-slate-700 mb-3">{para.title}</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm">{para.textAt}</p>
+                        </div>
+                        
+                        <div class="{showDiff ? 'col-span-3' : 'col-span-6'} p-6 border-r border-gray-200">
+                            <h3 class="font-bold text-sm text-slate-700 mb-3">{para.title}</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm">{para.textLi}</p>
                         </div>
 
-                        <p class="text-slate-800 leading-relaxed text-[1.15rem]">
-                            {@html law.diffHtml}
-                        </p>
+                        {#if showDiff}
+                            <div class="col-span-6 p-8 group {para.stats.isIdentical ? 'opacity-40 hover:opacity-100 grayscale' : 'bg-white shadow-[inset_10px_0_15px_-10px_rgba(0,0,0,0.03)]'}">
+                                <div class="flex items-center justify-between mb-4">
+                                    <h3 class="font-bold text-lg text-slate-900">{para.title}</h3>
+                                    {#if !para.stats.isIdentical}
+                                        <div class="flex gap-2 text-xs font-mono font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">
+                                            {#if para.stats.addedWords > 0} <span class="text-green-600">+{para.stats.addedWords}</span> {/if}
+                                            {#if para.stats.addedWords > 0 && para.stats.deletedWords > 0} <span class="text-slate-300">|</span> {/if}
+                                            {#if para.stats.deletedWords > 0} <span class="text-red-500">-{para.stats.deletedWords}</span> {/if}
+                                        </div>
+                                    {:else}
+                                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-1 rounded">Identisch</span>
+                                    {/if}
+                                </div>
+                                <p class="text-slate-800 leading-relaxed text-base">
+                                    {@html para.diffHtml}
+                                </p>
+                            </div>
+                        {/if}
+
                     </div>
                 {/each}
             </div>
-        </div>
-
+        {/key}
     </div>
 </div>
+
+<style>
+    /* Der letzte Performance-Bremser-Killer. 
+      Der Browser rendert und berechnet Layouts nur für die Zeilen, 
+      die sich physisch im Viewport befinden.
+    */
+    .law-row {
+        content-visibility: auto;
+        contain-intrinsic-size: auto 250px;
+    }
+</style>
