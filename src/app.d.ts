@@ -9,5 +9,9 @@ declare global {
 		// interface Platform {}
 	}
 }
+declare module '$lib/data/laws.json' {
+    const value: any;
+    export default value;
+}
 
 export {};
