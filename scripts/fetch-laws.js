@@ -3,7 +3,7 @@ import path from 'path';
 import * as cheerio from 'cheerio';
 import DiffMatchPatch from 'diff-match-patch';
 
-const OUTPUT_FILE = path.join(process.cwd(), 'src/lib/data/laws.json');
+const OUTPUT_FILE = path.join(process.cwd(), 'static', 'laws.json');
 
 const LAWS_CONFIG = [
     { id: 'ABGB', title: 'Allgemeines bürgerliches Gesetzbuch', at: 'at_abgb.txt', li: 'li_abgb.txt' },
