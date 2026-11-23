@@ -1,0 +1,65 @@
+[
+	{
+		"id": "ABGB",
+		"title": "Allgemeines bürgerliches Gesetzbuch",
+		"matchStrategy": "id",
+		"sources": {
+			"at": {
+				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&ShowPrintPreview=True",
+				"legacyFile": "at_abgb.txt",
+				"minProvisions": 1000
+			},
+			"li": {
+				"url": "https://www.gesetze.li/konso/html/1003001000",
+				"legacyFile": "li_abgb.txt",
+				"minProvisions": 800
+			}
+		}
+	},
+	{
+		"id": "ZPO",
+		"title": "Zivilprozessordnung",
+		"matchStrategy": "lexical",
+		"sources": {
+			"at": {
+				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001699&ShowPrintPreview=True",
+				"legacyFile": "at_zpo.txt",
+				"minProvisions": 500
+			},
+			"li": {
+				"url": "https://www.gesetze.li/konso/html/1912009001",
+				"legacyFile": "li_zpo.txt",
+				"minProvisions": 500
+			}
+		}
+	},
+	{
+		"id": "StPO",
+		"title": "Strafprozessordnung",
+		"matchStrategy": "lexical",
+		"sources": {
+			"at": {
+				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&ShowPrintPreview=True",
+				"legacyFile": "at_stpo.txt",
+				"minProvisions": 450
+			},
+			"li": {
+				"url": "https://www.gesetze.li/konso/html/1988062000",
+				"legacyFile": "li_stpo.txt",
+				"minProvisions": 350
+			}
+		}
+	},
+	{
+		"id": "StGB",
+		"title": "Strafgesetzbuch",
+		"matchStrategy": "id",
+		"sources": {
+			"at": {
+				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&ShowPrintPreview=True",
+				"minProvisions": 300
+			},
+			"li": { "url": "https://www.gesetze.li/konso/html/1988037000", "minProvisions": 300 }
+		}
+	}
+]

@@ -1,5 +1,8 @@
 node_modules
 
+# Local immutable source archive and updater lock
+/.law-data/
+
 # Output
 .output
 .vercel
