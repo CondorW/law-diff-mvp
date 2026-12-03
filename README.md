@@ -37,7 +37,7 @@ npm run data:reparse                       # archiviertes HTML neu parsen, keine
 
 `data:watch` ist vorbereitet, aber kein Hintergrunddienst wird automatisch installiert oder gestartet. Der Prozess muss laufen, damit regelmäßig geprüft wird. Er kann durch einen vorhandenen Prozessmanager verwaltet werden. Bei einem Fehler endet er mit Exitcode 1; ein Dienst sollte ihn mit Backoff neu starten. Bei statischem Hosting muss das neue `build/` weiterhin über den bestehenden Veröffentlichungsprozess ausgeliefert werden.
 
-Pro fälliger Quelle wird **ein vollständiges konsolidiertes Gesetz** geladen, statt jeden Paragraphen einzeln abzurufen oder die gesamte RIS-/Lilex-Domain zu crawlen: im Normalfall höchstens acht Scrape-Aufrufe pro Prüflauf. HTTP 429 und 5xx werden höchstens zweimal wiederholt; dadurch können zusätzliche Aufrufe entstehen. Innerhalb der lokalen Prüffrist sind es null Aufrufe. Jeder tatsächliche Abruf setzt `maxAge: 0`, damit Firecrawl keine ältere Cache-Fassung liefert. Firecrawl-Credits fallen gemäß dem eigenen Tarif an.
+Pro fälliger Quelle wird **ein vollständiges konsolidiertes Gesetz** geladen, statt jeden Paragraphen einzeln abzurufen oder die gesamte RIS-/Lilex-Domain zu crawlen: im Normalfall höchstens neun Scrape-Aufrufe pro Prüflauf. HTTP 429 und 5xx werden höchstens zweimal wiederholt; dadurch können zusätzliche Aufrufe entstehen. Innerhalb der lokalen Prüffrist sind es null Aufrufe. Jeder tatsächliche Abruf setzt `maxAge: 0`, damit Firecrawl keine ältere Cache-Fassung liefert. Firecrawl-Credits fallen gemäß dem eigenen Tarif an.
 
 **LLM-Tokenverbrauch für Abrufaufbereitung, Zuordnung und Diff: 0.** Angefordert wird ausschließlich `rawHtml`. Keine Agenten, JSON-Extraktion, Zusammenfassungen, Embeddings oder LLM-gestützte Inhaltsbereinigung. Das große HTML bleibt lokal und wird nicht als Prompt verarbeitet. Firecrawls zusätzlicher Change-Tracking-/Markdown-Output ist dafür nicht erforderlich: lokale SHA-256-Hashes erkennen Änderungen und erhalten eine selbst kontrollierte Historie.
 
@@ -52,22 +52,28 @@ Pro fälliger Quelle wird **ein vollständiges konsolidiertes Gesetz** geladen, 
 
 Die Datenbasis kann über Prüffristen aktuell gehalten werden; sie verspricht keine sofortige Erkennung zwischen zwei Abrufen. Das UI unterscheidet Quellenprüfung und juristische Aussage: `geprüft` bezeichnet den Abrufzeitpunkt, nicht das Inkrafttreten. Ein Fassungsdatum wird separat gespeichert, wenn es aus dem Dokument zuverlässig auslesbar ist. Alte manuelle `data-raw/`-Dateien werden nur bei fehlendem Snapshot für die drei bisherigen Gesetze als ausdrücklich ungeprüfte Altdaten verwendet.
 
-## Zuordnung und Diff
+## Zuordnung, Quellenprüfung und Diff
 
-- ABGB und StGB: Zuordnung nach gleicher Paragraphenbezeichnung. Das UI nennt diese Methode ausdrücklich; gleiche Nummern sind kein Beweis rechtlicher Gleichwertigkeit.
-- ZPO und StPO: deterministische Wortähnlichkeit mit mindestens 65 %, mindestens zwölf Wörtern und mindestens acht Prozentpunkten Abstand zum nächsten Kandidaten in **beiden** Richtungen. Nur eindeutige gegenseitige Favoriten werden gepaart, unabhängig von der Reihenfolge. Das sind lexikalische Vorschläge, keine semantische oder juristische Bewertung. Die Schwellen sind konservative technische Vorgaben und noch nicht an einer juristisch annotierten Referenzsammlung kalibriert.
-- Unzugeordnete AT- **und** LI-Bestimmungen bleiben sichtbar. Eine fehlende Zuordnung behauptet nicht, dass rechtlich kein Äquivalent existiert. 1:n-/n:1-Zuordnungen werden nicht automatisch behauptet.
-- Der Wort-Diff erhält Originalschreibweisen, Zahlen und Satzzeichen. `ß`/`ss` wird nur zur Kandidatensuche vereinheitlicht. Ein Platzhaltertext wird niemals als Gesetzestext verglichen. HTML wird vor der Anzeige maskiert.
+Alle vier Gesetzespaare nutzen eine inhaltsgestützte Kandidatensuche. Eine gleiche Paragraphennummer reicht nicht aus. Gewichtet werden unterscheidungskräftige Wörter des jeweiligen Korpus (TF-IDF/Cosinus), Überschriften und normalisierte historische Schreibweisen. Die Nummer ist erst bei vorhandener Inhaltsevidenz ein schwaches Zusatzsignal. Ungeprüfte Vorschläge werden nur bei gegenseitig eindeutigen Favoriten verbunden (Textscore mindestens 0,74, Abstand mindestens 0,06, mindestens drei gemeinsame Wortstämme). Diese technischen Schwellen sind nicht juristisch kalibriert; ein Textscore ist keine Wahrscheinlichkeit rechtlicher Gleichwertigkeit.
+
+Für quellengeprüfte Ausnahmen enthält `config/correspondences.json` nachvollziehbare Quellen, Prüfdaten, exakte Textfingerabdrücke und explizite 1:n-/n:1-Beziehungen. Die Einträge sind Vergleichsvorschläge mit offener juristischer Freigabe. Geänderte Texte machen sie ungültig und sichtbar prüfbedürftig. Überschneidende Nachweise werden abgelehnt. Ein Regelvermerk ohne LI-Ziel verhindert eine unbelegte direkte Zuordnung, behauptet aber nicht die Abwesenheit verwandter Regelungen im gesamten LI-Recht.
+
+Das liechtensteinische Ehegesetz wird als zusätzliche, artikelgegliederte Quelle für den ABGB-Vergleich erschlossen. Seine Schlüssel sind ausdrücklich mit `EheG/art:` abgegrenzt. Unzugeordnete AT- und LI-Bestimmungen bleiben sichtbar, ohne einen Löschungs-/Einfügungs-Diff zu erzeugen. Kandidaten, Einzelquellen, Textsuche und ein Prüfbedarfsfilter unterstützen die Kanzlei bei der fachlichen Kontrolle.
+
+Der Wort-Diff erhält Zahlen, Originalschreibweisen und Satzzeichen. Orthographieangleichung und Stemming dienen ausschließlich der Kandidatensuche. HTML wird vor der Anzeige maskiert. Der gesamte Ablauf benötigt weiterhin keine LLM-Token.
+
+Die konkreten Stichproben, offenen Fragen und amtlichen Quellen dokumentiert [der Prüfbericht](docs/MATCHING_REVIEW_2026-12-03.md). `npm run data:audit` prüft die erwarteten Ergebnisse am tatsächlichen Gesamtdatensatz und erzeugt `static/matching-audit.json`, einschließlich einer Liste der Familienrechtsfälle. Der Audit ist keine allgemeine Genauigkeitsgarantie.
 
 ## Weitere Gesetze
 
-Ein neues Objekt in `config/laws.json` mit `id`, `title`, `matchStrategy` (`id` oder `lexical`), `sources.at` und `sources.li` ergänzen. Jede Quelle benötigt eine aktuelle amtliche URL und eine plausible `minProvisions`-Grenze. Anschließend `npm run data:update` ausführen. Die aktuellen Adapter sind für paragraphengegliederte Hauptgesetze vorgesehen. Rein artikelgegliederte Gesetze benötigen einen expliziten Adapter und einen eigenen Namespace; unbekannte Paragraphenbezeichnungen brechen ab.
+Ein neues Objekt in `config/laws.json` mit `id`, `title`, `matchStrategy` (`hybrid`), `sources.at` und `sources.li` ergänzen. Jede Quelle benötigt eine aktuelle amtliche URL und eine plausible `minProvisions`-Grenze. Anschließend `npm run data:update` ausführen. Die aktuellen Adapter sind für paragraphengegliederte Hauptgesetze vorgesehen. Zusätzliche Quellen stehen unter `sources.at.additional` bzw. `sources.li.additional` mit eigener `id`, URL, `kind` (`par` oder `art`) und Mindestumfang. Der LI-Adapter unterstützt artikelgegliederte Quellen mit eigenem Namespace; unbekannte Bezeichnungen und doppelte Schlüssel brechen ab.
 
 ## Prüfung
 
 ```sh
 npm test
 npm run check
+npm run data:audit
 npm run lint
 npm run build
 ```

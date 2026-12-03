@@ -1,0 +1,3690 @@
+{
+  "generatedAt": "2026-12-03T22:03:28.545Z",
+  "purpose": "Regressions- und Vollständigkeitsprüfung; keine juristische Freigabe oder allgemeine Genauigkeitsgarantie",
+  "checks": [
+    {
+      "id": "ABGB-par-44",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:44"
+      ],
+      "expectedLi": [
+        "EheG/art:1"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "EheG/art:1"
+      ],
+      "note": "Begriff bzw. Wesen der Ehe. In LI ist das Eherecht im EheG geregelt; der aufgehobene ABGB-Sammelblock 44 bis 134 ist keine Entsprechung. Unterschiedliche Voraussetzungen und Rechtsfolgen bleiben fachlich zu prüfen."
+    },
+    {
+      "id": "ABGB-par-90",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:90"
+      ],
+      "expectedLi": [
+        "EheG/art:43"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "EheG/art:43"
+      ],
+      "note": "Eheliche Gemeinschaft, Treue und Beistand. LI Art. 43 deckt nicht alle Teilregelungen des österreichischen § 90 ab; Vergleich nur des gemeinsamen Regelungsgegenstands."
+    },
+    {
+      "id": "ABGB-par-138",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:138"
+      ],
+      "expectedLi": [
+        "par:137b"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:137b"
+      ],
+      "note": "Kindeswohl und dessen Kriterien. Die Kriterien sind unterschiedlich gegliedert und inhaltlich nicht deckungsgleich."
+    },
+    {
+      "id": "ABGB-par-158",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:158"
+      ],
+      "expectedLi": [
+        "par:144"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:144"
+      ],
+      "note": "Inhalt der Obsorge: Pflege, Erziehung, Vermögensverwaltung und Vertretung. Die österreichische Norm enthält weitere Einzelheiten; LI § 158 ist aufgehoben."
+    },
+    {
+      "id": "ABGB-par-186+par-187",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:186",
+        "par:187"
+      ],
+      "expectedLi": [
+        "par:177a"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:177a"
+      ],
+      "note": "Persönliche Kontakte: österreichische Grundsatz- und Ausführungsnorm gemeinsam gegenüber LI § 177a. Der LI-Text betrifft insbesondere den nicht obsorgeberechtigten Elternteil und enthält zusätzliche Regelungen; keine vollständige Gleichwertigkeit."
+    },
+    {
+      "id": "ABGB-par-214",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:214"
+      ],
+      "expectedLi": [
+        "par:150"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:150"
+      ],
+      "note": "Gerichtliche Überwachung bzw. Rechnungslegung über das Kindesvermögen; Voraussetzungen, Umfang und Ausnahmen weichen ab."
+    },
+    {
+      "id": "ABGB-par-268",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:268"
+      ],
+      "expectedLi": [],
+      "status": "review_required",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [],
+      "note": "Keine quellengeprüfte direkte Entsprechung freigegeben: AT regelt gesetzliche Erwachsenenvertretung; LI § 268 betrifft ein Rechtsmittel des Vormunds. Die liechtensteinische Sachwalterschaft ist fachlich gesondert zu beurteilen."
+    },
+    {
+      "id": "ABGB-par-284",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:284"
+      ],
+      "expectedLi": [
+        "par:275"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:275"
+      ],
+      "note": "Änderung und Beendigung der Kuratel; LI § 275 erfasst zugleich Sachwalterschaft. Sachlicher Vergleich mit unterschiedlichem Anwendungsbereich."
+    },
+    {
+      "id": "ZPO-par-19",
+      "lawId": "ZPO",
+      "atKeys": [
+        "par:19"
+      ],
+      "expectedLi": [
+        "par:19"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:19"
+      ],
+      "note": "Nebenintervention und Prozesshandlungen des Intervenienten. Abweichende Fassungen und Umfang; altertümliche Schreibweisen dürfen die Zuordnung nicht verhindern."
+    },
+    {
+      "id": "StPO-par-246",
+      "lawId": "StPO",
+      "atKeys": [
+        "par:246"
+      ],
+      "expectedLi": [
+        "par:194"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:194"
+      ],
+      "note": "Reihenfolge der Beweisaufnahme nach Vernehmung des Angeklagten. LI § 194 entspricht nur einem Teil der umfangreicheren österreichischen Regelung."
+    },
+    {
+      "id": "StPO-par-247",
+      "lawId": "StPO",
+      "atKeys": [
+        "par:247"
+      ],
+      "expectedLi": [
+        "par:195"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:195"
+      ],
+      "note": "Einzelne Vernehmung von Zeugen und Sachverständigen in der Hauptverhandlung. Belehrung und Beeidigung unterscheiden sich deutlich."
+    },
+    {
+      "id": "StPO-par-398",
+      "lawId": "StPO",
+      "atKeys": [
+        "par:398"
+      ],
+      "expectedLi": [
+        "par:246"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:246"
+      ],
+      "note": "Beginn der Rechtswirkungen eines Strafurteils mit Rechtskraft; unterschiedliche Paragraphennummern."
+    },
+    {
+      "id": "StGB-par-153b",
+      "lawId": "StGB",
+      "atKeys": [
+        "par:153b"
+      ],
+      "expectedLi": [
+        "par:153a"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:153a"
+      ],
+      "note": "Förderungsmissbrauch. Die Nummer ist verschoben; insbesondere Währungs- und Wertgrenzen unterscheiden sich."
+    },
+    {
+      "id": "StGB-par-220b",
+      "lawId": "StGB",
+      "atKeys": [
+        "par:220b"
+      ],
+      "expectedLi": [
+        "par:220"
+      ],
+      "status": "source_checked",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [
+        "par:220"
+      ],
+      "note": "Tätigkeitsverbot; Voraussetzungen, Reichweite und Dauer weichen ab."
+    },
+    {
+      "id": "StGB-par-153a",
+      "lawId": "StGB",
+      "atKeys": [
+        "par:153a"
+      ],
+      "expectedLi": [],
+      "status": "review_required",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [],
+      "note": "Keine quellengeprüfte direkte Entsprechung freigegeben. LI § 153a betrifft Förderungsmissbrauch, nicht Geschenkannahme durch Machthaber. Andere Korruptionstatbestände dürfen nicht als deckungsgleiche Entsprechung eingesetzt werden."
+    },
+    {
+      "id": "StGB-par-219",
+      "lawId": "StGB",
+      "atKeys": [
+        "par:219"
+      ],
+      "expectedLi": [],
+      "status": "review_required",
+      "kind": "source-inspected",
+      "pass": true,
+      "actualLi": [],
+      "note": "Keine quellengeprüfte direkte Entsprechung freigegeben. LI § 219 betrifft pornographische Darstellungen Minderjähriger; LI § 218 Exhibitionismus. Beide sind andere Tatbestände als die österreichische Ankündigung zur Herbeiführung unzüchtigen Verkehrs."
+    },
+    {
+      "id": "ZPO-46-control",
+      "lawId": "ZPO",
+      "atKeys": [
+        "par:46"
+      ],
+      "expectedLi": [
+        "par:46"
+      ],
+      "kind": "retrieval-control",
+      "pass": true,
+      "actualLi": [
+        "par:46"
+      ],
+      "status": "candidate",
+      "note": null
+    },
+    {
+      "id": "ZPO-477-control",
+      "lawId": "ZPO",
+      "atKeys": [
+        "par:477"
+      ],
+      "expectedLi": [
+        "par:446"
+      ],
+      "kind": "retrieval-control",
+      "pass": true,
+      "actualLi": [
+        "par:446"
+      ],
+      "status": "candidate",
+      "note": null
+    },
+    {
+      "id": "ABGB-137-control",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:137"
+      ],
+      "expectedLi": [
+        "par:137"
+      ],
+      "kind": "retrieval-control",
+      "pass": true,
+      "actualLi": [
+        "par:137"
+      ],
+      "status": "candidate",
+      "note": null
+    },
+    {
+      "id": "ABGB-2-control",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:2"
+      ],
+      "expectedLi": [
+        "par:2"
+      ],
+      "kind": "retrieval-control",
+      "pass": true,
+      "actualLi": [
+        "par:2"
+      ],
+      "status": "candidate",
+      "note": null
+    },
+    {
+      "id": "StGB-75-control",
+      "lawId": "StGB",
+      "atKeys": [
+        "par:75"
+      ],
+      "expectedLi": [
+        "par:75"
+      ],
+      "kind": "retrieval-control",
+      "pass": true,
+      "actualLi": [
+        "par:75"
+      ],
+      "status": "candidate",
+      "note": null
+    },
+    {
+      "id": "ABGB-138-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:138"
+      ],
+      "forbiddenLi": [
+        "par:138"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:137b"
+      ],
+      "status": "source_checked",
+      "note": "Kindeswohl und dessen Kriterien. Die Kriterien sind unterschiedlich gegliedert und inhaltlich nicht deckungsgleich."
+    },
+    {
+      "id": "ABGB-158-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:158"
+      ],
+      "forbiddenLi": [
+        "par:158"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:144"
+      ],
+      "status": "source_checked",
+      "note": "Inhalt der Obsorge: Pflege, Erziehung, Vermögensverwaltung und Vertretung. Die österreichische Norm enthält weitere Einzelheiten; LI § 158 ist aufgehoben."
+    },
+    {
+      "id": "ABGB-177-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:177"
+      ],
+      "forbiddenLi": [
+        "par:177"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [],
+      "status": "unmatched",
+      "note": null
+    },
+    {
+      "id": "ABGB-186-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:186"
+      ],
+      "forbiddenLi": [
+        "par:186"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:177a"
+      ],
+      "status": "source_checked",
+      "note": "Persönliche Kontakte: österreichische Grundsatz- und Ausführungsnorm gemeinsam gegenüber LI § 177a. Der LI-Text betrifft insbesondere den nicht obsorgeberechtigten Elternteil und enthält zusätzliche Regelungen; keine vollständige Gleichwertigkeit."
+    },
+    {
+      "id": "ABGB-187-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:187"
+      ],
+      "forbiddenLi": [
+        "par:187"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:177a"
+      ],
+      "status": "source_checked",
+      "note": "Persönliche Kontakte: österreichische Grundsatz- und Ausführungsnorm gemeinsam gegenüber LI § 177a. Der LI-Text betrifft insbesondere den nicht obsorgeberechtigten Elternteil und enthält zusätzliche Regelungen; keine vollständige Gleichwertigkeit."
+    },
+    {
+      "id": "ABGB-214-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:214"
+      ],
+      "forbiddenLi": [
+        "par:214"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:150"
+      ],
+      "status": "source_checked",
+      "note": "Gerichtliche Überwachung bzw. Rechnungslegung über das Kindesvermögen; Voraussetzungen, Umfang und Ausnahmen weichen ab."
+    },
+    {
+      "id": "ABGB-268-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:268"
+      ],
+      "forbiddenLi": [
+        "par:268"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [],
+      "status": "review_required",
+      "note": "Keine quellengeprüfte direkte Entsprechung freigegeben: AT regelt gesetzliche Erwachsenenvertretung; LI § 268 betrifft ein Rechtsmittel des Vormunds. Die liechtensteinische Sachwalterschaft ist fachlich gesondert zu beurteilen."
+    },
+    {
+      "id": "ABGB-284-wrong-number",
+      "lawId": "ABGB",
+      "atKeys": [
+        "par:284"
+      ],
+      "forbiddenLi": [
+        "par:284"
+      ],
+      "kind": "negative-control",
+      "pass": true,
+      "actualLi": [
+        "par:275"
+      ],
+      "status": "source_checked",
+      "note": "Änderung und Beendigung der Kuratel; LI § 275 erfasst zugleich Sachwalterschaft. Sachlicher Vergleich mit unterschiedlichem Anwendungsbereich."
+    }
+  ],
+  "conservation": [
+    {
+      "lawId": "ABGB",
+      "jurisdiction": "at",
+      "expected": 1333,
+      "actual": 1333,
+      "pass": true
+    },
+    {
+      "lawId": "ABGB",
+      "jurisdiction": "li",
+      "expected": 1187,
+      "actual": 1187,
+      "pass": true
+    },
+    {
+      "lawId": "ZPO",
+      "jurisdiction": "at",
+      "expected": 605,
+      "actual": 605,
+      "pass": true
+    },
+    {
+      "lawId": "ZPO",
+      "jurisdiction": "li",
+      "expected": 639,
+      "actual": 639,
+      "pass": true
+    },
+    {
+      "lawId": "StPO",
+      "jurisdiction": "at",
+      "expected": 550,
+      "actual": 550,
+      "pass": true
+    },
+    {
+      "lawId": "StPO",
+      "jurisdiction": "li",
+      "expected": 447,
+      "actual": 447,
+      "pass": true
+    },
+    {
+      "lawId": "StGB",
+      "jurisdiction": "at",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "lawId": "StGB",
+      "jurisdiction": "li",
+      "expected": 414,
+      "actual": 414,
+      "pass": true
+    }
+  ],
+  "familySummary": {
+    "source_checked": 7,
+    "candidate": 51,
+    "unmatched": 106,
+    "review_required": 1,
+    "stale": 0
+  },
+  "familyReview": [
+    {
+      "at": [
+        {
+          "key": "par:44",
+          "title": "§ 44 – Begriff der Ehe,",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=44&FassungVom=2026-12-03",
+          "hash": "3fc7db509ae297b56f919122826e877ad77ff4ae6110497e7200ede0615c828e"
+        }
+      ],
+      "li": [
+        {
+          "key": "EheG/art:1",
+          "title": "EheG Art. 1 – Wesen der Ehe",
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:1",
+          "hash": "505f234970a2b5d099ce5a6bf0790d425d7e7e23ffcc163af77a33dff604672d"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Begriff bzw. Wesen der Ehe. In LI ist das Eherecht im EheG geregelt; der aufgehobene ABGB-Sammelblock 44 bis 134 ist keine Entsprechung. Unterschiedliche Voraussetzungen und Rechtsfolgen bleiben fachlich zu prüfen.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:45",
+          "title": "§ 45 – und des Eheverlöbnisses.",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=45&FassungVom=2026-12-03",
+          "hash": "f404461a346336a446e4c70d4a682b8a3fe0a80a231c6dec68c9c59cfa94ea33"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:46",
+          "title": "§ 46 – Rechtliche Wirkung des Rücktrittes vom Eheverlöbnisse.",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=46&FassungVom=2026-12-03",
+          "hash": "1ec3ed62185cef63ac77f647e446355735022d5e2cdb0817c6347836742f8d8f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:89",
+          "title": "§ 89 – Persönliche Rechtswirkungen der Ehe",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=89&FassungVom=2026-12-03",
+          "hash": "1d20ba1fdd3737a809b87965cdd799c4e923d6e3fefe354d0213762669aa2a95"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:90",
+          "title": "§ 90",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=90&FassungVom=2026-12-03",
+          "hash": "c03c117d21200fff94efa615e40df31ead4c1e85a75afc92804e94cbb922b195"
+        }
+      ],
+      "li": [
+        {
+          "key": "EheG/art:43",
+          "title": "EheG Art. 43 – Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten",
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:43",
+          "hash": "4e0ca2cee19c2e519b19f1570b1f89ef1c7397645db3fc2174e1b50a5f6d1683"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Eheliche Gemeinschaft, Treue und Beistand. LI Art. 43 deckt nicht alle Teilregelungen des österreichischen § 90 ab; Vergleich nur des gemeinsamen Regelungsgegenstands.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:91",
+          "title": "§ 91",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=91&FassungVom=2026-12-03",
+          "hash": "4a9b3857c09555b30a55c1db11d417c1e0b2b2bfbe95bb92924e45474a326b42"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:92",
+          "title": "§ 92",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=92&FassungVom=2026-12-03",
+          "hash": "1f5b2366543d074fcfe219f25ee0bb19c9ac2fbe553b2b0baee081dea3e73829"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:93",
+          "title": "§ 93 – Name",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=93&FassungVom=2026-12-03",
+          "hash": "2dc71f0af8fbbecfb13bb67da1e9cdd33c817b07e0d49db9f51363272a81657c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "EheG/art:44",
+          "title": "EheG Art. 44 – Familienname",
+          "score": 0.433,
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:44"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:93a",
+          "title": "§ 93a",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=93a&FassungVom=2026-12-03",
+          "hash": "9a80a9481384caeef2a5fc47c554325fabeab5e923dd99296b689a9620dbc7ae"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:93b",
+          "title": "§ 93b",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=93b&FassungVom=2026-12-03",
+          "hash": "a4506256f17a23d4c3b545d875a16f384755e36d93e30f97611e6c5bfa4d742b"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:93c",
+          "title": "§ 93c",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=93c&FassungVom=2026-12-03",
+          "hash": "074855f7ab528f2f141e93f52d73f1ed439e24143cf7fc0b2cf3865c673828cd"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:94",
+          "title": "§ 94 – Sonstige Wirkungen der Ehe",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=94&FassungVom=2026-12-03",
+          "hash": "c0ac4337ca6c3e51319b3a983af3ccf87dcef4ebb930d1defe5b98f7debf6ffe"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:140",
+          "title": "§ 140",
+          "score": 0.416,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:140"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:95",
+          "title": "§ 95",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=95&FassungVom=2026-12-03",
+          "hash": "bdef68700da901885a6579851f72e96218d3837a2d9ffc78f6f84bb63699e59c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:96",
+          "title": "§ 96",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=96&FassungVom=2026-12-03",
+          "hash": "f626e601d829e2cb95ecdb5832064523d41ec3b040a896005a1c0fe49f0c0d8f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:97",
+          "title": "§ 97",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=97&FassungVom=2026-12-03",
+          "hash": "6436269773ec6143800c174d110bfbc723c786710711680b293924edc5dd2492"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:98",
+          "title": "§ 98",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=98&FassungVom=2026-12-03",
+          "hash": "b19b63b39fe97e8d83c6daf844edba45bedf9d1539625d9ce6f77ba30991d74a"
+        }
+      ],
+      "li": [
+        {
+          "key": "EheG/art:46a",
+          "title": "EheG Art. 46a – Abgeltung der Mitwirkung im Erwerb des anderen Ehegatten",
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:46a",
+          "hash": "078be01776bb9e2fe59d6ceba6452116522e1ae1d50dd051b5579546572c4629"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:99",
+          "title": "§ 99",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=99&FassungVom=2026-12-03",
+          "hash": "84566fe3b1e03fae9ed9e755cdb9b17f8fa16fe9f7cb91ce55364f2981bebf3d"
+        }
+      ],
+      "li": [
+        {
+          "key": "EheG/art:46b",
+          "title": "EheG Art. 46b – Ansprüche auf Abgeltung",
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:46b",
+          "hash": "d319731c8110f9969c7325df7925752d83d23908561d6ecd973a2b9e2d892419"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:100",
+          "title": "§ 100",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=100&FassungVom=2026-12-03",
+          "hash": "a07a6ae75d0c8439d6584a04d9fc591555143484af4bf1ff789043357cdd7f48"
+        }
+      ],
+      "li": [
+        {
+          "key": "EheG/art:46c",
+          "title": "EheG Art. 46c – Ausschluss von Ansprüchen auf Abgeltung",
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:46c",
+          "hash": "4534658c3fa73ac5148c2c5323e25d00e8ccee19a8050d5e71ec0cefd01af5c1"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:137",
+          "title": "§ 137 – Allgemeine Grundsätze",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=137&FassungVom=2026-12-03",
+          "hash": "7db2c454193f964b54ed27f4220c2985cbc70e03552eef73678ee4b23988ff91"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:137",
+          "title": "§ 137",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:137",
+          "hash": "309679cd4e5d4a90bd7decb28c71fcd43ac0df0ee513e09a1540b3ad1c6a1068"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:138",
+          "title": "§ 138 – Kindeswohl",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=138&FassungVom=2026-12-03",
+          "hash": "227add5c0feae0bf0cdb6898924626b7c984877ffcf0f5b7a5af9b1d151abc5c"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:137b",
+          "title": "§ 137b",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:137b",
+          "hash": "5292294d945d19fa0898963c06e0590ae5401338abfcf1a7e50bbb170f2d9c35"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Kindeswohl und dessen Kriterien. Die Kriterien sind unterschiedlich gegliedert und inhaltlich nicht deckungsgleich.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:139",
+          "title": "§ 139",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=139&FassungVom=2026-12-03",
+          "hash": "3ad70bf33f848f07de2c6638832bf47c542c103dcb5131faeffe66102e2323f3"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:137a",
+          "title": "§ 137a",
+          "score": 0.699,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:137a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:140",
+          "title": "§ 140",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=140&FassungVom=2026-12-03",
+          "hash": "46f1a32738f6ad0d682288a14221866d4ac740ff09f9be1b447243bbcbe2bb9c"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138",
+          "title": "§ 138",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138",
+          "hash": "872b55060a52eb1d7a89c08422acc9509db5b03650d2b98ca2639bc4f3a29b9d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:141",
+          "title": "§ 141 – Handlungsfähigkeit in Abstammungsangelegenheiten",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=141&FassungVom=2026-12-03",
+          "hash": "7272a2c75e64e892e3d71809021e8586f192f574d196babf5b64d6ecc0b538de"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:138a",
+          "title": "§ 138a",
+          "score": 0.609,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:142",
+          "title": "§ 142 – Rechtsnachfolge in Abstammungsangelegenheiten",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=142&FassungVom=2026-12-03",
+          "hash": "61fef8aa729e996f9d62b3de3c02c8c0db5cff4e65d61cbf427adb1b57d5a307"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138b",
+          "title": "§ 138b",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138b",
+          "hash": "2aa5d17293d02c8fdf6331668f2b8859fbdc9bb7046514d98aa159db2ae66dfb"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:143",
+          "title": "§ 143",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=143&FassungVom=2026-12-03",
+          "hash": "5c2a16b4629e538e35c6dfdcf091d50b8848d2cacbcb127e76869658f7d9f4db"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138c",
+          "title": "§ 138c",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138c",
+          "hash": "027eb830cf13b404036914a5ef0da3033ef30d7690d556916a282b47689419b0"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:144",
+          "title": "§ 144 – Abstammung vom Vater und vom anderen Elternteil",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=144&FassungVom=2026-12-03",
+          "hash": "b9ae750cd43547284434f53df17f13620ea568a3a08cd47285e285581251d320"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:138d",
+          "title": "§ 138d",
+          "score": 0.641,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138d"
+        },
+        {
+          "key": "par:144a",
+          "title": "§ 144a",
+          "score": 0.323,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:144a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:145",
+          "title": "§ 145 – Anerkenntnis des Vaters und des anderen Elternteils",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=145&FassungVom=2026-12-03",
+          "hash": "33f5f9376229e98bb70f642c657c9d07bbd82219c62168363728670b15ac0c98"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138e",
+          "title": "§ 138e",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138e",
+          "hash": "66a0a5fdea8d7ceab66b593ac402ec33522cd4c1f194bb92b8192adaae1c85d4"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:146",
+          "title": "§ 146",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=146&FassungVom=2026-12-03",
+          "hash": "eb030ee586a87401fe9bbaa05edb9a0fac0799d8006b89457f951e624e6bf7bc"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138f",
+          "title": "§ 138f",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138f",
+          "hash": "e096182b3399111c5dfeb209d1597e8f3916978d280093b27b5e84ad57cd6647"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:147",
+          "title": "§ 147",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=147&FassungVom=2026-12-03",
+          "hash": "b44a4c76aeb3a1046012b3930fd218c8be304bcf0b76fafa82dda70c9b2cbccf"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138g",
+          "title": "§ 138g",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138g",
+          "hash": "6a74656dfe305e07f11fa4859c87d2c4168786e8875f4a51193cf043635cfc81"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:148",
+          "title": "§ 148 – Gerichtliche Feststellung der Vaterschaft",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=148&FassungVom=2026-12-03",
+          "hash": "2e2d1ff31abbc301b2cf740e257d0351a96306de72896e207729806b2d401b8c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:138h",
+          "title": "§ 138h",
+          "score": 0.635,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138h"
+        },
+        {
+          "key": "par:138l",
+          "title": "§ 138l",
+          "score": 0.331,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138l"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:149",
+          "title": "§ 149",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=149&FassungVom=2026-12-03",
+          "hash": "555dfd30a67fe2b5f3ef343f441de5c64c3435a6c19bdc15543c0a48ffb3444f"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138i",
+          "title": "§ 138i",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138i",
+          "hash": "85c8ed6ff56b663f63d2ba48f1a61e9a2e4e343e2a33b6fdb7074461d72a0dfd"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:150",
+          "title": "§ 150 – Vaterschaftsfeststellung bei bestehender Abstammung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=150&FassungVom=2026-12-03",
+          "hash": "113501ae8216d0d0ed4e812f497e751efc0879e07dcb927823a515c7584226fa"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138k",
+          "title": "§ 138k",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138k",
+          "hash": "745d20767737d00413f6b847589d04a14333d807df53017b3ebe806104eab25a"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:151",
+          "title": "§ 151 – Feststellung der Nichtabstammung vom Ehemann der Mutter",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=151&FassungVom=2026-12-03",
+          "hash": "566be66969a1c98bb074680eeb35795ab56dcec41ead4b39994137546afab9f5"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138l",
+          "title": "§ 138l",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138l",
+          "hash": "f8e741793b525643f786728f17c52826aca60c93b76681a0c64d9c24f621984d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:152",
+          "title": "§ 152",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=152&FassungVom=2026-12-03",
+          "hash": "a32cdf478740a8a88fe42f47d8facdd9e393cb879aeb0eeb6dac37f7281e3296"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:152a",
+          "title": "§ 152a",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=152a&FassungVom=2026-12-03",
+          "hash": "15c20274fb8eebf41fddbb3308dac2f9cd15b88b0115fb3a14fefc0506eef13f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:153",
+          "title": "§ 153",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=153&FassungVom=2026-12-03",
+          "hash": "fc53ac4dba00e75c2ded03a559517622c19ae6b5943e2a18a4fa1967b9d5b1d8"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138m",
+          "title": "§ 138m",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138m",
+          "hash": "1626bdb4f888f4661312a36a6906f646b9a63536c46aa76c2a03badea34bf3d8"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:154",
+          "title": "§ 154 – Rechtsunwirksamerklärung des Vaterschaftsanerkenntnisses",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=154&FassungVom=2026-12-03",
+          "hash": "b450d8a28bb741831c5740ecfb65c1aedf2aa177184b40dc8daf13fb6977b2ff"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:138n",
+          "title": "§ 138n",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:138n",
+          "hash": "e57b83ce213dbb3b7816d1ed490ee4a57f877841c498e1ccbbe435fc4697afce"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:154a",
+          "title": "§ 154a – Nicht-medizinisch unterstützte Fortpflanzung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=154a&FassungVom=2026-12-03",
+          "hash": "c699376c4fd2ceaa369861c418f9e331b3e982ebacfcebe4e474a35ea134bec5"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:155",
+          "title": "§ 155",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=155&FassungVom=2026-12-03",
+          "hash": "3d58a3d073908dd86dfe1d37c5f6eff14996d39822a33eb8717cd22979d3656f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "EheG/art:44",
+          "title": "EheG Art. 44 – Familienname",
+          "score": 0.383,
+          "url": "https://www.gesetze.li/konso/html/1974020000#art:44"
+        },
+        {
+          "key": "par:139",
+          "title": "§ 139",
+          "score": 0.361,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:139"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:156",
+          "title": "§ 156",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=156&FassungVom=2026-12-03",
+          "hash": "86d41f5b9b8f094bd3df7a13d9c9c1db379d2a8e94c309d0e4e9668941ec247f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:157",
+          "title": "§ 157",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=157&FassungVom=2026-12-03",
+          "hash": "adf9c689c88c51be8a0b9d6de5c41079ae5b3ebccd8438cd720d2b2644a7afe4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:139b",
+          "title": "§ 139b",
+          "score": 0.406,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:139b"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:158",
+          "title": "§ 158 – Inhalt der Obsorge",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=158&FassungVom=2026-12-03",
+          "hash": "5c126cc574682c41ca35000080c48067fbb557dda4d77944e96da6a727561145"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:144",
+          "title": "§ 144",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:144",
+          "hash": "00ab9fdca461d567ee55d5ab8b29f6a2b2c7a2d8f8034e492f39d8f58335e981"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Inhalt der Obsorge: Pflege, Erziehung, Vermögensverwaltung und Vertretung. Die österreichische Norm enthält weitere Einzelheiten; LI § 158 ist aufgehoben.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:159",
+          "title": "§ 159 – Wohlverhaltensgebot",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=159&FassungVom=2026-12-03",
+          "hash": "0928b7d52aeff840eca4efd9c4225d79ba46b88e4eef882c927ec077b52d3f9b"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:137a",
+          "title": "§ 137a",
+          "score": 0.699,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:137a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:160",
+          "title": "§ 160 – Pflege, Erziehung und Bestimmung des Aufenthalts des Kindes",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=160&FassungVom=2026-12-03",
+          "hash": "f6d7ab762b2c1644c9c43b19ce5ae9551245f1d7aff6b0b66a2e8217cbd210c3"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:146",
+          "title": "§ 146",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146",
+          "hash": "3b15b6ac52e97d6849e0545838261779a514c18633ccfdd0ddd1bc20daba85ca"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:161",
+          "title": "§ 161",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=161&FassungVom=2026-12-03",
+          "hash": "3c09ae3c42ce8c5de53053aa22ecbac74af48bf2937145f3f8998d1fd0ffb0f0"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:146a",
+          "title": "§ 146a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146a",
+          "hash": "1173a36668b7dceea1f6d0cb9273a1d8576332db5ee05608441187129cf67691"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:162",
+          "title": "§ 162",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=162&FassungVom=2026-12-03",
+          "hash": "e571277f3aacdeac528eeda088239dbc6b55d32caf41af60377cac00051085cc"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:146b",
+          "title": "§ 146b",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146b",
+          "hash": "26fc28a1db81b19f33eecd3cc61b750cf85ccb9307f6bcbe2941eae31bd1e606"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:163",
+          "title": "§ 163",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=163&FassungVom=2026-12-03",
+          "hash": "67b743da61e4b489cb02d8dc40197368b724a0c6946b6794cfd4cdf397cf4646"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:146d",
+          "title": "§ 146d",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146d",
+          "hash": "43eded56728d38215a04567c6cf69f30d587907f7457911c06b82d01d79af712"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:164",
+          "title": "§ 164 – Vermögensverwaltung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=164&FassungVom=2026-12-03",
+          "hash": "2f6c1fa19d0f3f321355af3fc708973f07d84bf3bc00f3af861340ecdae68835"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:149",
+          "title": "§ 149",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:149",
+          "hash": "8b5fbd6c49361176b35427b07473d7f46a55692c66f3d3afc695baeb65699f75"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:165",
+          "title": "§ 165",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=165&FassungVom=2026-12-03",
+          "hash": "34da09e1ec3ca41be3162addc0fed557561dc96d2af6692f93613dfb6192ad7e"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:166",
+          "title": "§ 166",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=166&FassungVom=2026-12-03",
+          "hash": "a00109ad68946c92f0881585566b960e8531268e4f6a47bb066ee80e7e500078"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:145c",
+          "title": "§ 145c",
+          "score": 0.496,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:145c"
+        },
+        {
+          "key": "par:209",
+          "title": "§ 209 – Ausschliessung des Vormundes von der Vermögensverwaltung",
+          "score": 0.347,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:209"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:167",
+          "title": "§ 167 – Gesetzliche Vertretung des Kindes",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=167&FassungVom=2026-12-03",
+          "hash": "02bc7d4337cf7ece4b0c1f201ec468055a6a43227e2b030aceb4e1586cb225cb"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:154",
+          "title": "§ 154",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:154",
+          "hash": "eb08b7f2f1b233c1316bb3289b50ab8511bf7af57db769d0885e8dc2db411370"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:168",
+          "title": "§ 168",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=168&FassungVom=2026-12-03",
+          "hash": "a7e660082fd4fe513595096a030f055fa7fc19e287d1c6a01bee5b2da2ec35aa"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:169",
+          "title": "§ 169",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=169&FassungVom=2026-12-03",
+          "hash": "4d06935c4f1255c38d8f9fe5098a295f802dd613d23d7a4ff3d8d578811986f7"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:154a",
+          "title": "§ 154a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:154a",
+          "hash": "636c7b191b141ff24381bf8ffe7e694d4bca1a141e4c8c4f24226bfde11bcc7d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:170",
+          "title": "§ 170 – Handlungsfähigkeit des Kindes",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=170&FassungVom=2026-12-03",
+          "hash": "5e737e15e14f1832b098fe2df23d35e10a6c69cbb767fab7ef5873e2f5af5ece"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:151",
+          "title": "§ 151",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:151",
+          "hash": "9731453258cf02972881aa0d133ed7215c6c73ec0fe726b952f47329732b9acc"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:171",
+          "title": "§ 171",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=171&FassungVom=2026-12-03",
+          "hash": "f11523537d7f63651f11a31b8228b2dac2d9c193f2dc9301c32ec3267798458a"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:152",
+          "title": "§ 152",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:152",
+          "hash": "301271b3c5422ed7989e3cca50039a16023697f1c3b70b3dced62623f3d6808c"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:172",
+          "title": "§ 172",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=172&FassungVom=2026-12-03",
+          "hash": "1c48ea85c914f605cf41d78ba83438fc987ec8c4d895217233ffd3ec70a13044"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:147",
+          "title": "§ 147",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:147",
+          "hash": "836649302b92fd98792781e55f1fa1ca03dcf72165cfe193d5321492518c4c62"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:173",
+          "title": "§ 173",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=173&FassungVom=2026-12-03",
+          "hash": "a96d877f9a56f81c74aa2e0b88576dc535c5bb810a4f9d3158bdcc63235a7568"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:146c",
+          "title": "§ 146c",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146c",
+          "hash": "3ceed08a8cbc689930345267c2c150c780a69816ac62bd9a50d0c982c41fde7d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:174",
+          "title": "§ 174",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=174&FassungVom=2026-12-03",
+          "hash": "a81c8e2e0b8e21915ac49c1dc17b2a2703eda4b70b707745534700efe2e580f5"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:176",
+          "title": "§ 176 – Deliktsfähigkeit des Kindes",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=176&FassungVom=2026-12-03",
+          "hash": "c8b109e636d21341ac90b7eb5af3cc6a0b86739bc20cf9e52d8be12ec070bb77"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:153",
+          "title": "§ 153",
+          "score": 0.394,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:153"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:177",
+          "title": "§ 177 – Obsorge der Eltern",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=177&FassungVom=2026-12-03",
+          "hash": "f48236b288c07ad9993899a873ed7e2c39b967a843a54a26110738b48fc69cc1"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:144a",
+          "title": "§ 144a",
+          "score": 0.481,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:144a"
+        },
+        {
+          "key": "par:177",
+          "title": "§ 177 – Obsorge bei Ungültigerklärung, Trennung oder Scheidung der Ehe",
+          "score": 0.349,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:177"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:178",
+          "title": "§ 178 – Obsorge bei Verhinderung eines Elternteils",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=178&FassungVom=2026-12-03",
+          "hash": "c15bc3f1ad1e9c863b4451b58c86ec350836439ae98be8fb2889ba0013f4ef35"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:145",
+          "title": "§ 145",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:145",
+          "hash": "cc4b1d2da5d9487d0546167c90af5c9da1c57cd7f3e6727160b0fc52aa54569b"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:179",
+          "title": "§ 179 – Obsorge bei Auflösung der Ehe und der häuslichen Gemeinschaft",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=179&FassungVom=2026-12-03",
+          "hash": "37dc2df843ac22d8ea52c7dd4772a4239905314877b1d8f7a896128948cf82bd"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:177",
+          "title": "§ 177 – Obsorge bei Ungültigerklärung, Trennung oder Scheidung der Ehe",
+          "score": 0.57,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:177"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:180",
+          "title": "§ 180 – Änderung der Obsorge",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=180&FassungVom=2026-12-03",
+          "hash": "d60d905ccaada1808cc5df166d361ee4fe2d669244fe2ab1e72c26aff11e981f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:181",
+          "title": "§ 181 – Entziehung oder Einschränkung der Obsorge",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=181&FassungVom=2026-12-03",
+          "hash": "e0c42b8f7e34fad48de921ea8d042f399d840081d6456f4e2b4c8f320db6d0ba"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:176",
+          "title": "§ 176",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:176",
+          "hash": "507cec73d3240f2549283ecd207187e052f8fa70de9d3fa2435c88e3e454a91c"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:182",
+          "title": "§ 182",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=182&FassungVom=2026-12-03",
+          "hash": "705aafaab6a74a7dda8d68b7e3cd4ceae7057566aa3d908e0d14db681b8e83c9"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:176b",
+          "title": "§ 176b",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:176b",
+          "hash": "071af3a406b0715425263f15f57f1f20c22d03b9b94488856f0ec584571fae32"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:183",
+          "title": "§ 183 – Erlöschen der Obsorge",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=183&FassungVom=2026-12-03",
+          "hash": "8c7b537f3903b6e9a1be82a712442bd50fbe5095c3e8fa222769bbbc31e09eee"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:172",
+          "title": "§ 172 – Erlöschen der Obsorge",
+          "score": 0.429,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:172"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:184",
+          "title": "§ 184 – Pflegeeltern",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=184&FassungVom=2026-12-03",
+          "hash": "be61f247897d9321a9cc5f9783cdfb8490cc558fb06f02e74265d7bf8fad0417"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:185",
+          "title": "§ 185",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=185&FassungVom=2026-12-03",
+          "hash": "f161e8d69de1b9ebb1b7b163d2be91da910efb8663018d8392434193b584e01b"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:186a",
+          "title": "§ 186a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:186a",
+          "hash": "739c7c5e78bbdde28365775ec84ddeed533d17cb6628217dc6c3396306a8bb2d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:186",
+          "title": "§ 186 – Persönliche Kontakte",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=186&FassungVom=2026-12-03",
+          "hash": "2f83bf1bb954ffe4339afa2338696f482def09e47c5c0d99f0a89e73d10782b2"
+        },
+        {
+          "key": "par:187",
+          "title": "§ 187",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=187&FassungVom=2026-12-03",
+          "hash": "f2fe32cf7aa31c3167ff2bc5906a97d832fed434bd525733f8b4c0b41584dbea"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:177a",
+          "title": "§ 177a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:177a",
+          "hash": "64cc60f7691159516c01e43dfea0e6d329b8ac1c2e90075e11b2c90ebabf77c5"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Persönliche Kontakte: österreichische Grundsatz- und Ausführungsnorm gemeinsam gegenüber LI § 177a. Der LI-Text betrifft insbesondere den nicht obsorgeberechtigten Elternteil und enthält zusätzliche Regelungen; keine vollständige Gleichwertigkeit.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:188",
+          "title": "§ 188",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=188&FassungVom=2026-12-03",
+          "hash": "1f9d30c31402296edefb48c66d34cbe21aacb3c166f5513815f55cf0d319372c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:189",
+          "title": "§ 189 – Informations-, Äußerungs- und Vertretungsrecht",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=189&FassungVom=2026-12-03",
+          "hash": "43ea7430ef93865d00ef621bd26f7a4b2b46c2bf4a5cc8ef6c61e7e42d95fb38"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:178",
+          "title": "§ 178",
+          "score": 0.509,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:178"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:190",
+          "title": "§ 190 – Vereinbarungen über die Obsorge, die persönlichen Kontakte und den Unterhalt",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=190&FassungVom=2026-12-03",
+          "hash": "b5b995c9a87b675190745809f89340115fe1fbaf116a7be8a8aa0716d70108d3"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:191",
+          "title": "§ 191",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=191&FassungVom=2026-12-03",
+          "hash": "1cd0bca9ac832dbf898b284c271b871c48d4c0e1a8d252c27b7ee94d8800d881"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:179",
+          "title": "§ 179",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:179",
+          "hash": "2e7077b8114c00bc6bb917230b208495e7acd4da527967e8ba3e053d9193c49c"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:192",
+          "title": "§ 192 – Form; Eintritt der Wirksamkeit",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=192&FassungVom=2026-12-03",
+          "hash": "1fc2729723706532f54d028ab060613ee9b583570dfadf7f0507fb029afd3359"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:179a",
+          "title": "§ 179a – Form; Eintritt der Wirksamkeit",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:179a",
+          "hash": "7e7645b25a84b21c0ea198b13c513afd8f39648d0c8f213775c6498f38cd67f8"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:193",
+          "title": "§ 193 – Alter",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=193&FassungVom=2026-12-03",
+          "hash": "fb3648febc7fb5ad60d2366fa3912ce500274c027770176c2403bb243025f1b1"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:180",
+          "title": "§ 180 – Alter",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:180",
+          "hash": "11d7bd222f564d86f5c6d3194256d75c7cf4869caae7205a8592d1fda43a0bb2"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:194",
+          "title": "§ 194 – Bewilligung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=194&FassungVom=2026-12-03",
+          "hash": "7a5f60e0ca03d1a01f6148165d5841ebb0f0be993dd49e1de9f3c168062c7e96"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:180a",
+          "title": "§ 180a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:180a",
+          "hash": "64fe9730c4d3add132845dc96c72b45d71c239509fd62217a618e554fd35a26e"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:195",
+          "title": "§ 195",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=195&FassungVom=2026-12-03",
+          "hash": "939b19ba284f4195e944580e1eab148110affb6e5709055e455f67acb6dde3ce"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:181",
+          "title": "§ 181",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:181",
+          "hash": "5f1b76e8b62e029d1723e5f262c5662199288aa8204fd90e9cf69ac9b51e9083"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:196",
+          "title": "§ 196",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=196&FassungVom=2026-12-03",
+          "hash": "951afc210908c655e5cfc4f718be22380665bfb9f805ee9c2be6bd38af78d06f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:181a",
+          "title": "§ 181a",
+          "score": 0.708,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:181a"
+        },
+        {
+          "key": "par:181",
+          "title": "§ 181",
+          "score": 0.378,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:181"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:197",
+          "title": "§ 197 – Wirkungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=197&FassungVom=2026-12-03",
+          "hash": "e87fca91c6532f0f67ffe04ac48243349a88ec1a1d88c512208b0f44c8d947f8"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:182",
+          "title": "§ 182",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:182",
+          "hash": "faac4fc756efc7c63f55703d8b6fe2276831ed57ef2042dd47dd2804d6441860"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:198",
+          "title": "§ 198",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=198&FassungVom=2026-12-03",
+          "hash": "5ebab0c2924f9a8aff42d8fbdc2bc239e399b65893e0f48d9219efb686e38a0a"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:182a",
+          "title": "§ 182a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:182a",
+          "hash": "6fd1a44ce93a560fb6bc016ba2d11477876c54b7c0ec9f97a087f0ff2942e67b"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:199",
+          "title": "§ 199",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=199&FassungVom=2026-12-03",
+          "hash": "25a21d32d726a528d76f2e4a5406f8a68b7496d7a942beca5c4dd30687109677"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:182b",
+          "title": "§ 182b",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:182b",
+          "hash": "dc2a73e2a4cf42f869e214b56a5cd671fee4c0ebe0579ffc39c9fe2220987d4b"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:200",
+          "title": "§ 200 – Widerruf und Aufhebung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=200&FassungVom=2026-12-03",
+          "hash": "4709fdedd4a6bc3a85932877f224d01940791d81f1ddfebb81ab25c43c27cf8d"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:184",
+          "title": "§ 184",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:184",
+          "hash": "5d64656426468dd428d7a5b8594472b1486029275cdae0edd13c076770a4d5f7"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:201",
+          "title": "§ 201",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=201&FassungVom=2026-12-03",
+          "hash": "6ebdc5fa35ae1aeb76488a81edd3dd99179893b4b76182e756e7dba77b2d9e06"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:184a",
+          "title": "§ 184a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:184a",
+          "hash": "3e6a5c83468c58d3da49fc89c0c4af9c9e6c5d2254fe7d591d89fd10d8c93940"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:202",
+          "title": "§ 202",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=202&FassungVom=2026-12-03",
+          "hash": "22f5755ef025e3847da2740482591f6d134762b2822b58c452ac6c1e7b5237fc"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:185",
+          "title": "§ 185",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:185",
+          "hash": "e3ec128dd10931ef6a9c5c82980f93edc0a5bc2db7ad494a790cc79d83bd5e5d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:203",
+          "title": "§ 203",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=203&FassungVom=2026-12-03",
+          "hash": "7b62de2de64cb2ad9b9a28b0f3e3fb0d10ee29d1e4ce417106c9a9fabf27bcb9"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:185a",
+          "title": "§ 185a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:185a",
+          "hash": "1ad5cdc1840fb44423d520a2bdc97c9dfc00654705cfb1447362d8121d109e65"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:204",
+          "title": "§ 204",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=204&FassungVom=2026-12-03",
+          "hash": "1b73091771b9af2c9f83724a2ff77fbed0ad8a5bd0461c972bcd9f1ff325d9f4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:205",
+          "title": "§ 205",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=205&FassungVom=2026-12-03",
+          "hash": "5c569985f6a3407091441f8ed11d939f4c33bc4bbcc19455ca703992cf966ef3"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:270",
+          "title": "§ 270 – Bestellung",
+          "score": 0.419,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:270"
+        },
+        {
+          "key": "par:191",
+          "title": "§ 191",
+          "score": 0.408,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:191"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:206",
+          "title": "§ 206",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=206&FassungVom=2026-12-03",
+          "hash": "8d057bb41c27f91d85cf70dca56040b032179f06c7cefb764e3d0658fda322a1"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:271",
+          "title": "§ 271",
+          "score": 0.544,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:271"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:207",
+          "title": "§ 207 – Aufgaben des Kinder- und Jugendhilfeträgers",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=207&FassungVom=2026-12-03",
+          "hash": "4ab8286ac4d91e5d53fbc342174671d845f3d3df7e7533e097da3baece0b71f3"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:211",
+          "title": "§ 211",
+          "score": 0.581,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:211"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:207a",
+          "title": "§ 207a",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=207a&FassungVom=2026-12-03",
+          "hash": "e9857c7d1da22896b0144725886bd077457b285eb582bea58485912aa8dc54db"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:208",
+          "title": "§ 208",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=208&FassungVom=2026-12-03",
+          "hash": "47ebc0978355d47a247cbcbf92539d3b831e3ba33e105b1d145f63123b568c37"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:212",
+          "title": "§ 212",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:212",
+          "hash": "3bab133c89a6ad0111a787074be54c33d57921ac88061de280e511af21fef27e"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:209",
+          "title": "§ 209",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=209&FassungVom=2026-12-03",
+          "hash": "e3c0bdab0dba3967640e5158593b165c85e9feffc00a531e37b6c41e29013018"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:213",
+          "title": "§ 213",
+          "score": 0.327,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:213"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:210",
+          "title": "§ 210",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=210&FassungVom=2026-12-03",
+          "hash": "d577a7e0a182cdf9c98ede3b0fa28854b58292005ccfa12dc143ff6a983e424e"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:214",
+          "title": "§ 214",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:214",
+          "hash": "2299ed6493010044f09fd27e8c16e2d2cd8609346a178c13203bf258b8969749"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:211",
+          "title": "§ 211",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=211&FassungVom=2026-12-03",
+          "hash": "c070709bab53750954237c1efd11ce574e507846c191d54cb3b99ef3f4a79d4e"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:215",
+          "title": "§ 215",
+          "score": 0.626,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:215"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:212",
+          "title": "§ 212",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=212&FassungVom=2026-12-03",
+          "hash": "be4319329038bc71071697a89758f334511ad5239ce882716177b8fe1210e08b"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:213",
+          "title": "§ 213 – a) in Angelegenheiten der Pflege und Erziehung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=213&FassungVom=2026-12-03",
+          "hash": "0fcc0bb814125543e667ed8408670c5da617d528bbb27d4b7397366af693d4b4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:283",
+          "title": "§ 283",
+          "score": 0.641,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:283"
+        },
+        {
+          "key": "par:245",
+          "title": "§ 245 – Vertretung",
+          "score": 0.633,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:245"
+        },
+        {
+          "key": "par:146c",
+          "title": "§ 146c",
+          "score": 0.35,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146c"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:214",
+          "title": "§ 214 – Überwachung der Vermögensverwaltung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=214&FassungVom=2026-12-03",
+          "hash": "238afc252f9ef9556a03161209f2f5df7a70933292981ceaf5722f17072f6f01"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:150",
+          "title": "§ 150",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:150",
+          "hash": "669f671d1f175386e300929cbf79c07a805de1191253a2621c94bf5c6dd1398e"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Gerichtliche Überwachung bzw. Rechnungslegung über das Kindesvermögen; Voraussetzungen, Umfang und Ausnahmen weichen ab.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:215",
+          "title": "§ 215 – Allgemeine Grundsätze",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=215&FassungVom=2026-12-03",
+          "hash": "3f050fa7dd8e19a24764376125ecb208549c71f9118032cab401406ab7583bdb"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:230",
+          "title": "§ 230 – des Geldes (Anlegung von Mündelgeld)",
+          "score": 0.541,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:230"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:216",
+          "title": "§ 216 – Mündelsichere Spareinlagen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=216&FassungVom=2026-12-03",
+          "hash": "c94322fd4542acae29bfd977d566366d950dee916268c71d225929ea8a60bbb5"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:217",
+          "title": "§ 217 – Mündelsichere Wertpapiere und Forderungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=217&FassungVom=2026-12-03",
+          "hash": "2100ecb3b3b801a25d973d5f0b18e4ec435748fe495510feabd2dc54caa035f6"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:218",
+          "title": "§ 218 – Mündelsichere Kredite",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=218&FassungVom=2026-12-03",
+          "hash": "b8f073328617db41dd60661cd0fe599a69a11e2f8500f75e6eed4f49a488698e"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:219",
+          "title": "§ 219 – Mündelsichere Liegenschaften",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=219&FassungVom=2026-12-03",
+          "hash": "18ccdad3e95181047dd09d6c6ec289efd2a6691c5301d2cf8e3a5672de4373fc"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:220",
+          "title": "§ 220 – Andere Anlageformen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=220&FassungVom=2026-12-03",
+          "hash": "46fa6f4a8ba26d63f5ae533518ee2564e9fd46d40ca0407599210f2faf665c4d"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:221",
+          "title": "§ 221",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=221&FassungVom=2026-12-03",
+          "hash": "fc330985f250faecc4a0bcd193bf6205083729b1c74045a5c31d4822f2f7305d"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:222",
+          "title": "§ 222 – Veräußerung von beweglichem Vermögen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=222&FassungVom=2026-12-03",
+          "hash": "2528cad979d2437bfb98ed6fbd26744a99759ec0320bc2bb87e81e022df789c5"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:223",
+          "title": "§ 223 – Veräußerung von unbeweglichem Gut",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=223&FassungVom=2026-12-03",
+          "hash": "cdda4fe5bd9bc43bb2718753fefb64a92afbe44d8f21f940d87773ba153a80fe"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:232",
+          "title": "§ 232 – in Rücksicht des unbeweglichen",
+          "score": 0.466,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:232"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:224",
+          "title": "§ 224 – Entgegennahme von Zahlungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=224&FassungVom=2026-12-03",
+          "hash": "a613dcb72f6ad2812991e4433ed4c1b61b6c3984d6ab80140e6f9c27a2a9c4ee"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:225",
+          "title": "§ 225 – Änderungen in der Obsorge",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=225&FassungVom=2026-12-03",
+          "hash": "74f7690da7e056a10da383c65cf395ada798eaa294b5cace8711891388f2b135"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:225a",
+          "title": "§ 225a",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=225a&FassungVom=2026-12-03",
+          "hash": "f0c7d6b7e2d3fda90189b7d70668363ddb5b8cb3c2a370fc9f9f06fa48f820a2"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:226",
+          "title": "§ 226",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=226&FassungVom=2026-12-03",
+          "hash": "a6e7a3fc6e1f1bfc0bce82ed9b3a72d92780934f85c820beaa48882628d15cf2"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:227",
+          "title": "§ 227 – Haftung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=227&FassungVom=2026-12-03",
+          "hash": "620dd541998263dc2537d36b7d3192bc4b9cbb9885e874921d23b85d2447a6c4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:228",
+          "title": "§ 228",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=228&FassungVom=2026-12-03",
+          "hash": "46f68eeb812406bb4e748d9e6f3909fe5ad76753cec70afd71b95bf0051176e4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:274",
+          "title": "§ 274 – Haftung",
+          "score": 0.715,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:274"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:229",
+          "title": "§ 229 – Entschädigung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=229&FassungVom=2026-12-03",
+          "hash": "a0cf0958684138d3fbd4b8bf788ec23429d613688b492d53ecb7d8100c930d4c"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:266",
+          "title": "§ 266 – Entschädigung des Vormundes",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:266",
+          "hash": "d020a9b548f127a8623ff5d40584ac327516373db5da7a24aaa653297bc37c6d"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:230",
+          "title": "§ 230 – Entgelt und Aufwandsersatz",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=230&FassungVom=2026-12-03",
+          "hash": "aa26aa3de4ae59954c4ecc9ded2ce3369e659f94aa0cdd7a84164d4546797c45"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:267",
+          "title": "§ 267 – Entgelt und Aufwandersatz des Vormundes",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:267",
+          "hash": "aa18d7ed0c557b8f2f38d1de4c7ccc1b58f81cbd1fb3e6a78e95c24fbf520435"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:231",
+          "title": "§ 231",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=231&FassungVom=2026-12-03",
+          "hash": "568557a82f04d4f09b7109d2fc3597a359cf2e8ea07951cefa0f10e4e2bcd2a7"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:140",
+          "title": "§ 140",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:140",
+          "hash": "d3eddc64f0b70988d948ac8037b67aa0e5440d870c4431fdca89cf8482cf92b3"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:232",
+          "title": "§ 232",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=232&FassungVom=2026-12-03",
+          "hash": "2e3353684322865468f3127be3dcc46a97d18a277196a4303d5f1e438f32326b"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:141",
+          "title": "§ 141",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:141",
+          "hash": "ea72344e205940489bd77efdbb931358ebb708a9ed5a3d7d740d8340c63ecb06"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:233",
+          "title": "§ 233",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=233&FassungVom=2026-12-03",
+          "hash": "f342d664989bbdf00c5ab458d24d7af36ce263cfc141fcd2ac81d5e5f8053cbb"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:142",
+          "title": "§ 142",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:142",
+          "hash": "d1ec93e57d4ad7f00a0f5a16de7bf9cfa16e83a734a932e86a2acb49ad714fde"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:234",
+          "title": "§ 234",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=234&FassungVom=2026-12-03",
+          "hash": "97749b61cc91f9a5d752d71356f01d60ab6da399b289fa56ce3c1f7b94948ffd"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:143",
+          "title": "§ 143",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:143",
+          "hash": "e54aef9215d12084cd02e1d008b1c44b6a56099577fcd300f26e0a9de43c1b1f"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:235",
+          "title": "§ 235 – Ansprüche im Zusammenhang mit der Geburt",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=235&FassungVom=2026-12-03",
+          "hash": "6f25a3e2aaa796226610698621d27b12b7d8ef7915dd971a40715c18a42aed8b"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:143a",
+          "title": "§ 143a",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:143a",
+          "hash": "e0ca5e6be7fb7b912879626a8b2bd607e77d23592d9ef9b707f4b9bc35653e4b"
+        }
+      ],
+      "status": "candidate",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:239",
+          "title": "§ 239 – Selbstbestimmung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=239&FassungVom=2026-12-03",
+          "hash": "56cceb95928d4d6168e49802fdb95207ff7dab0d65aad220eba95af6928789ea"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:240",
+          "title": "§ 240 – Nachrang der Stellvertretung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=240&FassungVom=2026-12-03",
+          "hash": "080f0687f872802720aea975549f7455ad03fb0f76dd3bcf6d993371d2fdb739"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:241",
+          "title": "§ 241 – Selbstbestimmung trotz Stellvertretung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=241&FassungVom=2026-12-03",
+          "hash": "4ab75b4a21dbb6111175b2739c8c409aba3ef457fdfaf60c81e721e96ad04679"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:281",
+          "title": "§ 281 – c) Berücksichtigung des Willens und der Bedürfnisse der behinderten Person",
+          "score": 0.394,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:281"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:242",
+          "title": "§ 242 – Handlungsfähigkeit",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=242&FassungVom=2026-12-03",
+          "hash": "5abb5a940fa914cfd29ea5b4fc8c317246fcc364e6535f142d333ecedc62d92b"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:280",
+          "title": "§ 280 – b) Geschäftsfähigkeit der behinderten Person",
+          "score": 0.612,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:280"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:243",
+          "title": "§ 243 – Eignung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=243&FassungVom=2026-12-03",
+          "hash": "76adc1d323340a8de71f6429455407c3265382cd62f4f89072f6a2c6d86f7029"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:244",
+          "title": "§ 244 – Erwachsenenvertreter-Verfügung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=244&FassungVom=2026-12-03",
+          "hash": "2b403d8e6a388a8705ac73e12fa4ed0ca8619109652ece47bb2115a5c502f66e"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:245",
+          "title": "§ 245 – Beginn und Fortbestand",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=245&FassungVom=2026-12-03",
+          "hash": "c89fab8a6606a6ef0650071645c1b980b0936ce7b95add5fdb59e254231d9c28"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:246",
+          "title": "§ 246 – Änderung, Übertragung und Beendigung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=246&FassungVom=2026-12-03",
+          "hash": "b4f02de826170238f489f61376b8942dc2bc1743e9ce3ef3942035ffd5b48ceb"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:247",
+          "title": "§ 247 – Kontakte",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=247&FassungVom=2026-12-03",
+          "hash": "27f7dce9f732c37c2d0cbf052dd66a3633cb61eec1b939cac0bbea4da7c48091"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:282",
+          "title": "§ 282",
+          "score": 0.523,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:282"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:248",
+          "title": "§ 248 – Verschwiegenheitspflicht",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=248&FassungVom=2026-12-03",
+          "hash": "56c450a1a47c1b6ab6e861a25f8ae2e6de251061f777b43acefcb201fe6ceaf5"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:249",
+          "title": "§ 249 – Haftung und Aufwandersatz",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=249&FassungVom=2026-12-03",
+          "hash": "a0080a6f0ce2da9b872441af1cbec7dbbbfca3a16691b9dc83741ea351169232"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:274",
+          "title": "§ 274 – Haftung",
+          "score": 0.513,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:274"
+        },
+        {
+          "key": "par:267",
+          "title": "§ 267 – Entgelt und Aufwandersatz des Vormundes",
+          "score": 0.326,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:267"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:250",
+          "title": "§ 250 – Vertretung in personenrechtlichen Angelegenheiten",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=250&FassungVom=2026-12-03",
+          "hash": "a2d984b50f633d891797b948b03dcbd76ae4d954ea8de70cfec50df1b43b1370"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:251",
+          "title": "§ 251 – Bemühung um Betreuung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=251&FassungVom=2026-12-03",
+          "hash": "8acfbbe190daf8a103b1ab47ff612ec0fd8e8ba293cf53cfc32657e5f397210f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:282",
+          "title": "§ 282",
+          "score": 0.377,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:282"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:252",
+          "title": "§ 252 – a) entscheidungsfähiger Personen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=252&FassungVom=2026-12-03",
+          "hash": "b2f4b6c6556fd29188e37bb476d038456ade973f58cfda0c88835ac9cb21d20c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:283a",
+          "title": "§ 283a",
+          "score": 0.722,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:283a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:253",
+          "title": "§ 253 – b) nicht entscheidungsfähiger Personen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=253&FassungVom=2026-12-03",
+          "hash": "423dce7c7cff3a8cea65019d521e0a6e9669b4bc31bbe9d5857ed4f8fb34b3a8"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:254",
+          "title": "§ 254",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=254&FassungVom=2026-12-03",
+          "hash": "255c8bb4efdeca2e532f4f2762a9ca96afcebbd9231b768e334b836a747a0445"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:283",
+          "title": "§ 283",
+          "score": 0.356,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:283"
+        },
+        {
+          "key": "par:245",
+          "title": "§ 245 – Vertretung",
+          "score": 0.34,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:245"
+        },
+        {
+          "key": "par:283a",
+          "title": "§ 283a",
+          "score": 0.32,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:283a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:255",
+          "title": "§ 255 – Sterilisation",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=255&FassungVom=2026-12-03",
+          "hash": "2cfaa77a6c8de69a75eec7cd9ee02f8c2e28a911c0b4e8e85ed93a4edd42694f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:284",
+          "title": "§ 284",
+          "score": 0.606,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:284"
+        },
+        {
+          "key": "par:146d",
+          "title": "§ 146d",
+          "score": 0.324,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:146d"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:256",
+          "title": "§ 256 – Forschung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=256&FassungVom=2026-12-03",
+          "hash": "d26feb92638849d2afe560e02791062eb98f579a06fe6973424e0e3b43cce744"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:284",
+          "title": "§ 284",
+          "score": 0.453,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:284"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:257",
+          "title": "§ 257 – Änderung des Wohnortes",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=257&FassungVom=2026-12-03",
+          "hash": "f8b950402d4526f8e35151cda136111bd41634ffa7817782c0bcbb3248dfe95c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:284a",
+          "title": "§ 284a",
+          "score": 0.441,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:284a"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:258",
+          "title": "§ 258",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=258&FassungVom=2026-12-03",
+          "hash": "6458c7504d9c3e8f92428e44addac18020a492819d073b2ea6f0d16e2ecacdc1"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:259",
+          "title": "§ 259",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=259&FassungVom=2026-12-03",
+          "hash": "d8c9efab6ceb4f445a25aba26555d540e1db32968dabaabdac38725f65b55cc4"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:260",
+          "title": "§ 260 – Vollmacht für den Vorsorgefall",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=260&FassungVom=2026-12-03",
+          "hash": "cc73ee80201f328f23fdaa2351cc7a5aa642c8b0cdacb300c81091c7da0ffd6a"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:284b",
+          "title": "§ 284b",
+          "score": 0.348,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:284b"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:261",
+          "title": "§ 261 – Wirkungsbereich",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=261&FassungVom=2026-12-03",
+          "hash": "64451938b8e29bf2bebfc1eca12d94088bf6204b6e08020b9e88e1d48fc67d1c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:262",
+          "title": "§ 262 – Form",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=262&FassungVom=2026-12-03",
+          "hash": "3acc0df155b084dfd581fc7315c7365c849c7f3ae6b9acc8704957931f86285a"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:284b",
+          "title": "§ 284b",
+          "score": 0.331,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:284b"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:263",
+          "title": "§ 263 – Registrierung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=263&FassungVom=2026-12-03",
+          "hash": "44d7af4f866e82a700b30ed0e83b3a9305d93f223335bc8131f2eb2a9b7103ce"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:264",
+          "title": "§ 264 – Voraussetzungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=264&FassungVom=2026-12-03",
+          "hash": "013b417a2a7ac5f9ccecd1ec5ad2c05e2cbbc45c5cd8183a1d47acd3517f0d6c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:265",
+          "title": "§ 265 – Wirkungsbereich",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=265&FassungVom=2026-12-03",
+          "hash": "8bde9f69e0fdbc634480d7d1ef210145a2f58b3d5ff7f9edff4c47df42ee047a"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:266",
+          "title": "§ 266 – Form",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=266&FassungVom=2026-12-03",
+          "hash": "fbe23bcdf33621c304c748a51dba8920b624e7a1b9bdbbcb2e6981d2a7526813"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:267",
+          "title": "§ 267 – Registrierung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=267&FassungVom=2026-12-03",
+          "hash": "b42694fbdb85060a74c9a387e37639c0ac0e0cab157fdcdfa2c8d1938297e09d"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:268",
+          "title": "§ 268 – Voraussetzungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=268&FassungVom=2026-12-03",
+          "hash": "59e0ad4d7ed6e8ade586d6a56839635480c46f8c676eea8f8b6398e6d0381ff5"
+        }
+      ],
+      "li": [],
+      "status": "review_required",
+      "note": "Keine quellengeprüfte direkte Entsprechung freigegeben: AT regelt gesetzliche Erwachsenenvertretung; LI § 268 betrifft ein Rechtsmittel des Vormunds. Die liechtensteinische Sachwalterschaft ist fachlich gesondert zu beurteilen.",
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:269",
+          "title": "§ 269 – Wirkungsbereich",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=269&FassungVom=2026-12-03",
+          "hash": "1a16ab091785e0967da5d66370566f6bcbf08808ebdca69064d302358a38c07a"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:270",
+          "title": "§ 270 – Registrierung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=270&FassungVom=2026-12-03",
+          "hash": "8418fce27a4069a809f2ab36ec5e27cd699fd5c0c66f5f727329ba40b53c3d4d"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:271",
+          "title": "§ 271 – Voraussetzungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=271&FassungVom=2026-12-03",
+          "hash": "476c61a10ac51d84503a019a4bdd92f332a75c8415cba95a4795207a828cfb67"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:272",
+          "title": "§ 272 – Wirkungsbereich",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=272&FassungVom=2026-12-03",
+          "hash": "edb3f80ee686667d026ff94e46d7a1b22bfb97930a27ff7696dcd07a86128c88"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:273",
+          "title": "§ 273 – Auswahl und Bestellung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=273&FassungVom=2026-12-03",
+          "hash": "9b193dd42ac5269febde1d7cd766dae0f8985d0ae0715528e645ef78ef324509"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:271",
+          "title": "§ 271",
+          "score": 0.389,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:271"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:274",
+          "title": "§ 274",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=274&FassungVom=2026-12-03",
+          "hash": "21026982543dd2537295418c92bd7a58525299f9cf03ad33fe8aad92b0d7598c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:275",
+          "title": "§ 275",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=275&FassungVom=2026-12-03",
+          "hash": "27a83486fc52995df287227c1353beda1a2b47bfab083417cd0497c8fcd42c03"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:271",
+          "title": "§ 271",
+          "score": 0.323,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:271"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:276",
+          "title": "§ 276 – Entschädigung, Entgelt und Aufwandersatz",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=276&FassungVom=2026-12-03",
+          "hash": "994830781779b5cc9a8d83595eb54e09deb11f4911467a2f403c6a6c2c442a77"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:273",
+          "title": "§ 273 – Entschädigung, Entgelt und Aufwandersatz",
+          "score": 0.714,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:273"
+        },
+        {
+          "key": "par:266",
+          "title": "§ 266 – Entschädigung des Vormundes",
+          "score": 0.512,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:266"
+        },
+        {
+          "key": "par:267",
+          "title": "§ 267 – Entgelt und Aufwandersatz des Vormundes",
+          "score": 0.441,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:267"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:277",
+          "title": "§ 277 – Voraussetzungen",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=277&FassungVom=2026-12-03",
+          "hash": "f102b4f242cdbce459709adabeb614b7fb94aab20eb1713a12718733f3c5deff"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:278",
+          "title": "§ 278 – Wirkungsbereich",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=278&FassungVom=2026-12-03",
+          "hash": "3e00f76538672daa1d717e64123551c7674fd785936814e0c8fe54205c184bb8"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": []
+    },
+    {
+      "at": [
+        {
+          "key": "par:279",
+          "title": "§ 279 – Auswahl und Bestellung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=279&FassungVom=2026-12-03",
+          "hash": "cc0031087205c20ef3901a619dba0d97baf39e78d77266f4bfc660302d51815c"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:270",
+          "title": "§ 270 – Bestellung",
+          "score": 0.464,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:270"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:280",
+          "title": "§ 280",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=280&FassungVom=2026-12-03",
+          "hash": "e33afa055e5b368bff21d40746844227b74aef209ae86112263a7b88a033236f"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:271",
+          "title": "§ 271",
+          "score": 0.701,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:271"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:281",
+          "title": "§ 281 – Besondere Rechte und Pflichten des Kurators",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=281&FassungVom=2026-12-03",
+          "hash": "830e9bf5a837986445cbd58482349bec2e1b0d6275cce9ccd423ac3e9e9a6e92"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:272",
+          "title": "§ 272 – Rechte und Pflichten",
+          "score": 0.453,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:272"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:282",
+          "title": "§ 282 – Verschwiegenheitspflicht und Haftung",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=282&FassungVom=2026-12-03",
+          "hash": "04af8e1d8f7e4e8c41f1a5963fd9b8c662519bb3f86fc96487d7e966fc4a682a"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:274",
+          "title": "§ 274 – Haftung",
+          "score": 0.688,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:274"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:283",
+          "title": "§ 283 – Entschädigung, Entgelt und Aufwandersatz",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=283&FassungVom=2026-12-03",
+          "hash": "f9cb44e98cd926279d116f2368918e62abb628be7c770eb4d8bcc781b3b2c29d"
+        }
+      ],
+      "li": [],
+      "status": "unmatched",
+      "note": null,
+      "candidates": [
+        {
+          "key": "par:273",
+          "title": "§ 273 – Entschädigung, Entgelt und Aufwandersatz",
+          "score": 0.657,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:273"
+        },
+        {
+          "key": "par:267",
+          "title": "§ 267 – Entgelt und Aufwandersatz des Vormundes",
+          "score": 0.494,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:267"
+        },
+        {
+          "key": "par:266",
+          "title": "§ 266 – Entschädigung des Vormundes",
+          "score": 0.386,
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:266"
+        }
+      ]
+    },
+    {
+      "at": [
+        {
+          "key": "par:284",
+          "title": "§ 284 – Änderung und Beendigung der Kuratel",
+          "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=284&FassungVom=2026-12-03",
+          "hash": "d553ce0d2c4583200d55310c68d4f6b223e16c990bf01ca069842f3f438d8569"
+        }
+      ],
+      "li": [
+        {
+          "key": "par:275",
+          "title": "§ 275 – Änderung und Beendigung",
+          "url": "https://www.gesetze.li/konso/html/1003001000#par:275",
+          "hash": "1802b9e4ecc525b24738a5c6bd10d748b479c174448079d6e532837549825713"
+        }
+      ],
+      "status": "source_checked",
+      "note": "Änderung und Beendigung der Kuratel; LI § 275 erfasst zugleich Sachwalterschaft. Sachlicher Vergleich mit unterschiedlichem Anwendungsbereich.",
+      "candidates": []
+    }
+  ]
+}

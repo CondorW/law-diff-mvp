@@ -1,0 +1,221 @@
+[
+	{
+		"id": "ABGB-par-44",
+		"lawId": "ABGB",
+		"atKeys": ["par:44"],
+		"expectedLi": ["EheG/art:1"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-90",
+		"lawId": "ABGB",
+		"atKeys": ["par:90"],
+		"expectedLi": ["EheG/art:43"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-138",
+		"lawId": "ABGB",
+		"atKeys": ["par:138"],
+		"expectedLi": ["par:137b"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-158",
+		"lawId": "ABGB",
+		"atKeys": ["par:158"],
+		"expectedLi": ["par:144"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-186+par-187",
+		"lawId": "ABGB",
+		"atKeys": ["par:186", "par:187"],
+		"expectedLi": ["par:177a"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-214",
+		"lawId": "ABGB",
+		"atKeys": ["par:214"],
+		"expectedLi": ["par:150"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-268",
+		"lawId": "ABGB",
+		"atKeys": ["par:268"],
+		"expectedLi": [],
+		"status": "review_required",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ABGB-par-284",
+		"lawId": "ABGB",
+		"atKeys": ["par:284"],
+		"expectedLi": ["par:275"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ZPO-par-19",
+		"lawId": "ZPO",
+		"atKeys": ["par:19"],
+		"expectedLi": ["par:19"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StPO-par-246",
+		"lawId": "StPO",
+		"atKeys": ["par:246"],
+		"expectedLi": ["par:194"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StPO-par-247",
+		"lawId": "StPO",
+		"atKeys": ["par:247"],
+		"expectedLi": ["par:195"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StPO-par-398",
+		"lawId": "StPO",
+		"atKeys": ["par:398"],
+		"expectedLi": ["par:246"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StGB-par-153b",
+		"lawId": "StGB",
+		"atKeys": ["par:153b"],
+		"expectedLi": ["par:153a"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StGB-par-220b",
+		"lawId": "StGB",
+		"atKeys": ["par:220b"],
+		"expectedLi": ["par:220"],
+		"status": "source_checked",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StGB-par-153a",
+		"lawId": "StGB",
+		"atKeys": ["par:153a"],
+		"expectedLi": [],
+		"status": "review_required",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "StGB-par-219",
+		"lawId": "StGB",
+		"atKeys": ["par:219"],
+		"expectedLi": [],
+		"status": "review_required",
+		"kind": "source-inspected"
+	},
+	{
+		"id": "ZPO-46-control",
+		"lawId": "ZPO",
+		"atKeys": ["par:46"],
+		"expectedLi": ["par:46"],
+		"kind": "retrieval-control"
+	},
+	{
+		"id": "ZPO-477-control",
+		"lawId": "ZPO",
+		"atKeys": ["par:477"],
+		"expectedLi": ["par:446"],
+		"kind": "retrieval-control"
+	},
+	{
+		"id": "ABGB-137-control",
+		"lawId": "ABGB",
+		"atKeys": ["par:137"],
+		"expectedLi": ["par:137"],
+		"kind": "retrieval-control"
+	},
+	{
+		"id": "ABGB-2-control",
+		"lawId": "ABGB",
+		"atKeys": ["par:2"],
+		"expectedLi": ["par:2"],
+		"kind": "retrieval-control"
+	},
+	{
+		"id": "StGB-75-control",
+		"lawId": "StGB",
+		"atKeys": ["par:75"],
+		"expectedLi": ["par:75"],
+		"kind": "retrieval-control"
+	},
+	{
+		"id": "ABGB-138-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:138"],
+		"forbiddenLi": ["par:138"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-158-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:158"],
+		"forbiddenLi": ["par:158"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-177-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:177"],
+		"forbiddenLi": ["par:177"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-186-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:186"],
+		"forbiddenLi": ["par:186"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-187-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:187"],
+		"forbiddenLi": ["par:187"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-214-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:214"],
+		"forbiddenLi": ["par:214"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-268-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:268"],
+		"forbiddenLi": ["par:268"],
+		"kind": "negative-control"
+	},
+	{
+		"id": "ABGB-284-wrong-number",
+		"lawId": "ABGB",
+		"atKeys": ["par:284"],
+		"forbiddenLi": ["par:284"],
+		"kind": "negative-control"
+	}
+]

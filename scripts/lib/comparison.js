@@ -1,7 +1,9 @@
 import DiffMatchPatch from 'diff-match-patch';
 import { hash } from './provisions.js';
+import { rankCandidates, selectMatches } from './matching.js';
+import { resolveEvidence } from './evidence.js';
 
-export const COMPARISON_VERSION = 1;
+export const COMPARISON_VERSION = 4;
 const escapeHtml = (text) =>
 	text
 		.replace(/&/g, '&amp;')
@@ -9,33 +11,6 @@ const escapeHtml = (text) =>
 		.replace(/>/g, '&gt;')
 		.replace(/"/g, '&quot;')
 		.replace(/'/g, '&#39;');
-
-// Multiset overlap of whole words. Orthographic folding is ONLY used for candidate retrieval.
-function words(text) {
-	return (
-		text
-			.toLocaleLowerCase('de')
-			.replace(/ß/g, 'ss')
-			.match(/[\p{L}\p{N}]+/gu) ?? []
-	);
-}
-
-function vector(text) {
-	const result = new Map();
-	for (const word of words(text)) result.set(word, (result.get(word) ?? 0) + 1);
-	return result;
-}
-
-function similarity(a, b) {
-	let common = 0;
-	let total = 0;
-	for (const [word, count] of a) {
-		total += count;
-		common += Math.min(count, b.get(word) ?? 0);
-	}
-	for (const count of b.values()) total += count;
-	return total ? (2 * common) / total : 0;
-}
 
 export function diffTexts(textAt, textLi) {
 	const dmp = new DiffMatchPatch();
@@ -74,88 +49,96 @@ export function diffTexts(textAt, textLi) {
 	return { diffHtml, stats: { addedWords, deletedWords, isIdentical: textAt === textLi } };
 }
 
-function pairProvisions(at, li, strategy) {
-	const matches = new Map();
-	if (strategy === 'id') {
-		const byKey = new Map(li.map((p) => [p.key, p]));
-		for (const p of at) {
-			const other = byKey.get(p.key);
-			if (other) matches.set(p.key, { other, method: 'number', score: null });
-		}
-		return matches;
-	}
-	if (strategy !== 'lexical') throw new Error(`Unbekannte Zuordnungsstrategie: ${strategy}`);
-	const eligibleLi = li.filter((p) => words(p.text).length >= 12);
-	const vectors = eligibleLi.map((p) => vector(p.text));
-	const reverse = new Map();
-	const forward = new Map();
-	for (const p of at) {
-		const v = vector(p.text);
-		// Very short boilerplate and repeal markers cannot establish an equivalence.
-		if (words(p.text).length < 12) continue;
-		const candidates = eligibleLi
-			.map((other, i) => ({ other, score: similarity(v, vectors[i]) }))
-			.sort((a, b) => b.score - a.score || a.other.key.localeCompare(b.other.key));
-		const best = candidates[0];
-		for (const c of candidates) {
-			const previous = reverse.get(c.other.key) ?? [];
-			previous.push({ key: p.key, score: c.score });
-			previous.sort((a, b) => b.score - a.score || a.key.localeCompare(b.key));
-			reverse.set(c.other.key, previous.slice(0, 2));
-		}
-		if (!best || best.score < 0.65 || best.score - (candidates[1]?.score ?? 0) < 0.08) continue;
-		forward.set(p.key, best);
-	}
-	for (const [key, candidate] of forward) {
-		const back = reverse.get(candidate.other.key);
-		if (back?.[0].key === key && back[0].score - (back[1]?.score ?? 0) >= 0.08) {
-			matches.set(key, { ...candidate, method: 'lexical' });
-		}
-	}
-	return matches;
-}
-
 export function compareLaw(config, at, li, previous = null) {
-	const comparisonHash = hash(JSON.stringify([COMPARISON_VERSION, config.matchStrategy, at, li]));
-	if (previous?.comparisonHash === comparisonHash) {
+	const rules = config.correspondences ?? [];
+	const comparisonHash = hash(
+		JSON.stringify([COMPARISON_VERSION, config.matchStrategy, at, li, rules])
+	);
+	if (previous?.comparisonHash === comparisonHash)
 		return { id: config.id, title: config.title, paragraphs: previous.paragraphs, comparisonHash };
-	}
-	const matches = pairProvisions(at, li, config.matchStrategy);
+	if (!['id', 'lexical', 'hybrid'].includes(config.matchStrategy))
+		throw new Error('Unbekannte Zuordnungsstrategie.');
+	const evidence = resolveEvidence(config.id, at, li, rules);
+	const availableAt = at.filter((p) => !evidence.reservedAt.has(p.key));
+	const availableLi = li.filter((p) => !evidence.reservedLi.has(p.key));
+	const rankings = rankCandidates(availableAt, availableLi);
+	const matches = selectMatches(availableAt, availableLi, rankings);
+	const groups = new Map(evidence.groups.flatMap((g) => g.at.map((p) => [p.key, g])));
+	const usedAt = new Set();
 	const usedLi = new Set();
-	const previousRows = new Map((previous?.paragraphs ?? []).map((p) => [p.id, p]));
 	const paragraphs = [];
-	const add = (a, b, match) => {
-		const id = a ? `at-${a.number}` : `li-${b.number}`;
-		const textAt = a?.text ?? '';
-		const textLi = b?.text ?? '';
-		const inputHash = hash(JSON.stringify([COMPARISON_VERSION, a?.hash, b?.hash, match]));
-		const cached = previousRows.get(id);
+	const previousRows = new Map((previous?.paragraphs ?? []).map((p) => [p.id, p]));
+	const joined = (ps) =>
+		ps.length === 1 ? ps[0].text : ps.map((p) => p.title + '\n' + p.text).join('\n\n');
+	const references = (ps) =>
+		ps.map((p) => ({ key: p.key, title: p.title, url: p.sourceUrl ?? null, hash: p.hash }));
+	const add = (left, right, match = {}) => {
+		const a = left[0],
+			b = right[0];
+		const id = a
+			? `at-${a.key.replace(/[^a-z0-9]+/gi, '-')}`
+			: `li-${b.key.replace(/[^a-z0-9]+/gi, '-')}`;
+		for (const p of left) usedAt.add(p.key);
+		for (const p of right) usedLi.add(p.key);
+		const textAt = joined(left),
+			textLi = joined(right);
+		const inputHash = hash(JSON.stringify([COMPARISON_VERSION, textAt, textLi]));
+		const old = previousRows.get(id);
 		const diff =
-			cached?.inputHash === inputHash
-				? { diffHtml: cached.diffHtml, stats: cached.stats }
-				: diffTexts(textAt, textLi);
+			left.length && right.length
+				? old?.inputHash === inputHash
+					? { diffHtml: old.diffHtml, stats: old.stats }
+					: diffTexts(textAt, textLi)
+				: { diffHtml: '', stats: { addedWords: 0, deletedWords: 0, isIdentical: false } };
+		const candidates = (a ? (rankings.get(a.key) ?? []) : [])
+			.filter((c) => c.score >= 0.32)
+			.slice(0, 3)
+			.map((c) => ({
+				key: c.other.key,
+				title: c.other.title,
+				score: Math.round(c.score * 1000) / 1000,
+				url: c.other.sourceUrl ?? null
+			}));
 		paragraphs.push({
 			id,
-			titleAt: a?.title ?? 'Nicht zugeordnet in AT',
-			titleLi: b?.title ?? 'Nicht zugeordnet in LI',
+			titleAt: left.map((p) => p.title).join(' + ') || 'Nicht zugeordnet in AT',
+			titleLi: right.map((p) => p.title).join(' + ') || 'Nicht zugeordnet in LI',
 			textAt,
 			textLi,
 			...diff,
 			inputHash,
-			match: {
-				status: a && b ? 'candidate' : 'unmatched',
-				method: match?.method ?? null,
-				score: match?.score ?? null
-			},
 			keyAt: a?.key ?? null,
-			keyLi: b?.key ?? null
+			keyLi: b?.key ?? null,
+			keysAt: left.map((p) => p.key),
+			keysLi: right.map((p) => p.key),
+			referencesAt: references(left),
+			referencesLi: references(right),
+			match: {
+				status: match.status ?? (a && b ? 'candidate' : 'unmatched'),
+				method: match.method ?? null,
+				score: match.score ?? null,
+				relation: match.relation ?? null,
+				note: match.note ?? null,
+				evidenceId: match.evidenceId ?? null,
+				checkedAt: match.checkedAt ?? null,
+				sources: match.sources ?? [],
+				candidates: a && !b ? candidates : []
+			}
 		});
 	};
 	for (const a of at) {
+		if (usedAt.has(a.key)) continue;
+		const group = groups.get(a.key);
+		if (group) {
+			add(group.at, group.li, group);
+			continue;
+		}
 		const match = matches.get(a.key);
-		if (match) usedLi.add(match.other.key);
-		add(a, match?.other, match);
+		add([a], match ? [match.other] : [], evidence.notices.get(a.key) ?? match ?? {});
 	}
-	for (const b of li) if (!usedLi.has(b.key)) add(null, b, null);
+	for (const b of li) if (!usedLi.has(b.key)) add([], [b]);
+	// Conservation invariant: a provision must never disappear or occur in two comparisons.
+	if (usedAt.size !== at.length || usedLi.size !== li.length)
+		throw new Error('Zuordnung verletzt die Vollständigkeit der Quelldaten.');
 	return { id: config.id, title: config.title, paragraphs, comparisonHash };
 }

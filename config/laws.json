@@ -2,7 +2,7 @@
 	{
 		"id": "ABGB",
 		"title": "Allgemeines bürgerliches Gesetzbuch",
-		"matchStrategy": "id",
+		"matchStrategy": "hybrid",
 		"sources": {
 			"at": {
 				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&ShowPrintPreview=True",
@@ -12,14 +12,23 @@
 			"li": {
 				"url": "https://www.gesetze.li/konso/html/1003001000",
 				"legacyFile": "li_abgb.txt",
-				"minProvisions": 800
+				"minProvisions": 800,
+				"additional": [
+					{
+						"id": "EheG",
+						"title": "Ehegesetz",
+						"url": "https://www.gesetze.li/konso/html/1974020000",
+						"kind": "art",
+						"minProvisions": 60
+					}
+				]
 			}
 		}
 	},
 	{
 		"id": "ZPO",
 		"title": "Zivilprozessordnung",
-		"matchStrategy": "lexical",
+		"matchStrategy": "hybrid",
 		"sources": {
 			"at": {
 				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001699&ShowPrintPreview=True",
@@ -36,7 +45,7 @@
 	{
 		"id": "StPO",
 		"title": "Strafprozessordnung",
-		"matchStrategy": "lexical",
+		"matchStrategy": "hybrid",
 		"sources": {
 			"at": {
 				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&ShowPrintPreview=True",
@@ -53,13 +62,16 @@
 	{
 		"id": "StGB",
 		"title": "Strafgesetzbuch",
-		"matchStrategy": "id",
+		"matchStrategy": "hybrid",
 		"sources": {
 			"at": {
 				"url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&ShowPrintPreview=True",
 				"minProvisions": 300
 			},
-			"li": { "url": "https://www.gesetze.li/konso/html/1988037000", "minProvisions": 300 }
+			"li": {
+				"url": "https://www.gesetze.li/konso/html/1988037000",
+				"minProvisions": 300
+			}
 		}
 	}
 ]

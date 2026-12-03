@@ -179,8 +179,9 @@ test('incremental refresh: TTL avoids requests, unchanged snapshots reused, chan
 	const changed = await run({ force: true });
 	assert.deepEqual(changed.find((r) => r.key === 'X-li').changes.modified, ['par:1']);
 	const output = await readJson(path.join(root, 'static/laws.json'));
-	assert.match(output[0].paragraphs[0].textLi, /20 Tage/);
-	assert.equal(output[0].paragraphs[0].stats.isIdentical, false);
+	const changedRow = output[0].paragraphs.find((p) => p.keyLi === 'par:1');
+	assert.match(changedRow.textLi, /20 Tage/);
+	assert.equal(changedRow.stats.isIdentical, false);
 });
 
 test('partial remote failure preserves the public dataset and source manifest', async (t) => {
@@ -328,4 +329,39 @@ test('offline rebuild respects the same writer lock as remote refresh', async (t
 	await fs.mkdir(path.join(root, '.law-data'));
 	await fs.writeFile(path.join(root, '.law-data/update.lock'), 'active');
 	await assert.rejects(buildLocalDatabase(root), /läuft bereits/);
+});
+
+test('related LI article source is collected under its own namespace and refreshed atomically', async (t) => {
+	const root = await temp(t);
+	const extended = structuredClone(registry);
+	extended[0].sources.li.additional = [
+		{
+			id: 'EheG',
+			title: 'Ehegesetz',
+			url: 'https://www.gesetze.li/konso/html/1974020000',
+			kind: 'art',
+			minProvisions: 1
+		}
+	];
+	let requests = 0;
+	await refreshDatabase({
+		root,
+		registry: extended,
+		log: () => {},
+		scrape: async (url) => {
+			requests++;
+			return {
+				html: url.includes('1974020000')
+					? '<div class="art"><a name="art:1"></a>Art. 1<div class="sacht">Wesen der Ehe</div><div class="abs">Die Ehe ist eine durch Vertrag begründete Gemeinschaft zweier Menschen.</div></div>'
+					: url.includes('ris.bka')
+						? atHtml('<p>Ein Gesetzestext.</p>')
+						: liHtml('<div class="abs">Ein Gesetzestext.</div>')
+			};
+		}
+	});
+	const db = await readJson(path.join(root, 'static/laws.json'));
+	assert.equal(requests, 3);
+	assert.equal(db[0].sources.li.provisionCount, 2);
+	assert.ok(db[0].paragraphs.some((p) => p.keysLi.includes('EheG/art:1')));
+	assert.equal(db[0].sources.li.additional[0].id, 'EheG');
 });

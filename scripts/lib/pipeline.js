@@ -5,6 +5,7 @@ import { randomUUID } from 'node:crypto';
 import { parseProvisions, hash, PARSER_VERSION } from './provisions.js';
 import { compareLaw } from './comparison.js';
 import { validateSourceUrl } from './firecrawl.js';
+import { sourceJobs, provisionUrl } from './sources.js';
 
 export async function readJson(file, fallback = undefined) {
 	try {
@@ -35,15 +36,20 @@ export async function loadRegistry(root) {
 			!/^[A-Za-z][A-Za-z0-9-]*$/.test(law.id) ||
 			ids.has(law.id) ||
 			!law.title ||
-			!['id', 'lexical'].includes(law.matchStrategy)
+			!['id', 'lexical', 'hybrid'].includes(law.matchStrategy)
 		)
 			throw new Error('Ungültiges Quellenregister.');
 		ids.add(law.id);
-		for (const jurisdiction of ['at', 'li']) {
-			const source = law.sources?.[jurisdiction];
+
+		const jobKeys = new Set();
+		for (const { source, jurisdiction, key } of sourceJobs(law)) {
+			if (jobKeys.has(key)) throw new Error('Doppelte Quellkennung.');
+			jobKeys.add(key);
+			if (source.namespace && !/^[A-Za-z][A-Za-z0-9-]*$/.test(source.namespace))
+				throw new Error('Ungültige zusätzliche Quellkennung.');
 			validateSourceUrl(source?.url, jurisdiction);
 			if (!Number.isInteger(source.minProvisions) || source.minProvisions < 1)
-				throw new Error(`Mindestumfang fehlt: ${law.id}/${jurisdiction}`);
+				throw new Error(`Mindestumfang fehlt: ${key}`);
 			if (source.legacyFile && path.basename(source.legacyFile) !== source.legacyFile)
 				throw new Error('Ungültiger lokaler Quellpfad.');
 		}
@@ -57,8 +63,13 @@ const snapshotPath = (root, digest) => {
 	return path.join(root, '.law-data/snapshots', `${digest}.json`);
 };
 
-async function sourceSnapshot(root, config, jurisdiction, entry) {
-	const source = config.sources[jurisdiction];
+async function sourceSnapshot(
+	root,
+	config,
+	jurisdiction,
+	entry,
+	source = config.sources[jurisdiction]
+) {
 	if (entry && (entry.url !== source.url || entry.parserVersion !== PARSER_VERSION)) {
 		throw new Error(
 			`Quellkonfiguration geändert: ${config.id}/${jurisdiction}. data:update bzw. data:reparse ausführen.`
@@ -89,18 +100,18 @@ export function changesBetween(previous, next) {
 
 async function assemble(root, registry, manifest, pending = new Map()) {
 	const previous = await readJson(path.join(root, 'static/laws.json'), []);
+	const correspondences = await readJson(path.join(root, 'config/correspondences.json'), []);
 	const result = [];
 	for (const config of registry) {
-		const snapshots = {};
+		const collected = { at: [], li: [] };
 		const sources = {};
-		for (const jurisdiction of ['at', 'li']) {
-			const key = `${config.id}-${jurisdiction}`;
+		for (const { source, jurisdiction, key } of sourceJobs(config)) {
 			const entry = manifest.sources[key];
-			snapshots[jurisdiction] =
-				pending.get(key) ?? (await sourceSnapshot(root, config, jurisdiction, entry));
-			const snapshot = snapshots[jurisdiction];
-			sources[jurisdiction] = {
-				url: config.sources[jurisdiction].url,
+			const snapshot =
+				pending.get(key) ?? (await sourceSnapshot(root, config, jurisdiction, entry, source));
+			const summary = {
+				id: source.id ?? config.id,
+				url: source.url,
 				fetchedAt: snapshot.fetchedAt,
 				asOf: entry?.asOf ?? snapshot.asOf,
 				checkedAt: entry?.checkedAt ?? null,
@@ -108,11 +119,23 @@ async function assemble(root, registry, manifest, pending = new Map()) {
 				provisionCount: snapshot.provisions.length,
 				snapshotHash: entry?.snapshotHash ?? null
 			};
+			if (source.namespace) {
+				sources[jurisdiction].additional ??= [];
+				sources[jurisdiction].additional.push(summary);
+				sources[jurisdiction].provisionCount += summary.provisionCount;
+			} else sources[jurisdiction] = summary;
+			collected[jurisdiction].push(
+				...snapshot.provisions.map((p) => ({
+					...p,
+					sourceId: source.id ?? config.id,
+					sourceUrl: provisionUrl(source, p, summary.asOf)
+				}))
+			);
 		}
 		const law = compareLaw(
-			config,
-			snapshots.at.provisions,
-			snapshots.li.provisions,
+			{ ...config, correspondences },
+			collected.at,
+			collected.li,
 			previous.find((p) => p.id === config.id)
 		);
 		result.push({ ...law, sources });
@@ -176,15 +199,7 @@ export async function refreshDatabase({
 	for (const id of lawIds)
 		if (!configs.some((c) => c.id === id)) throw new Error(`Unbekanntes Gesetz: ${id}`);
 	if (!Number.isFinite(ttlMs) || ttlMs < 0) throw new Error('Ungültiges Prüfintervall.');
-	const jobs = configs
-		.filter((c) => !lawIds.length || lawIds.includes(c.id))
-		.flatMap((config) =>
-			['at', 'li'].map((jurisdiction) => ({
-				key: `${config.id}-${jurisdiction}`,
-				config,
-				jurisdiction
-			}))
-		);
+	const jobs = configs.filter((c) => !lawIds.length || lawIds.includes(c.id)).flatMap(sourceJobs);
 	const release = await acquireLock(root, now);
 	try {
 		const manifest = await readJson(manifestPath(root), { version: 1, sources: {} });
@@ -192,8 +207,7 @@ export async function refreshDatabase({
 		const pending = new Map();
 		const report = [];
 		for (const job of jobs) {
-			const { config, jurisdiction, key } = job;
-			const source = config.sources[jurisdiction];
+			const { jurisdiction, key, source } = job;
 			validateSourceUrl(source.url, jurisdiction);
 			const before = manifest.sources[key];
 			const age = now.getTime() - Date.parse(before?.checkedAt);

@@ -1,7 +1,7 @@
 import * as cheerio from 'cheerio';
 import { createHash } from 'node:crypto';
 
-export const PARSER_VERSION = 3;
+export const PARSER_VERSION = 4;
 export const hash = (text) => createHash('sha256').update(text).digest('hex');
 
 // Only typographic whitespace is normalized. Spelling, numbers and punctuation stay intact.
@@ -29,8 +29,8 @@ function bodyText($, node) {
 	return cleanText(copy.text());
 }
 
-function insert(result, number, title, text, anchor) {
-	const key = `par:${number}`;
+function insert(result, number, title, text, anchor, kind = 'par', namespace = '') {
+	const key = `${namespace ? namespace + '/' : ''}${kind}:${number}`;
 	if (result.has(key)) throw new Error(`Doppelte Bestimmung ${key}; Quelle muss geprüft werden.`);
 	if (!text) throw new Error(`Leerer Gesetzestext bei ${key}; Veröffentlichung abgebrochen.`);
 	const cleanTitle = cleanText(title);
@@ -44,7 +44,13 @@ function insert(result, number, title, text, anchor) {
 	});
 }
 
-export function parseProvisions(html, jurisdiction, { minProvisions = 1 } = {}) {
+export function parseProvisions(
+	html,
+	jurisdiction,
+	{ minProvisions = 1, kind = 'par', namespace = '' } = {}
+) {
+	if (!['par', 'art'].includes(kind) || (jurisdiction === 'at' && kind !== 'par'))
+		throw new Error('Nicht unterstützter Bestimmungstyp.');
 	const $ = cheerio.load(html);
 	const provisions = new Map();
 	if (jurisdiction === 'at') {
@@ -74,19 +80,29 @@ export function parseProvisions(html, jurisdiction, { minProvisions = 1 } = {}) 
 		$('.art, .norm, .law-article').each((_, element) => {
 			const node = $(element);
 			const anchor = node.find('a[name]').first().attr('name') ?? '';
-			const match = anchor.match(/^par:(.+)$/i);
+			const match = anchor.match(new RegExp(`^${kind}:(.+)$`, 'i'));
 			// Explicit namespace: do not silently mix annex articles into the principal statute.
 			if (!match) return;
 			const number = match[1].toLowerCase();
 			if (!/^\d+[a-z]*(?:(?:\s+(?:bis|und)\s+|[-–])\d+[a-z]*)?$/i.test(number)) {
 				throw new Error(`Unbekannte Paragraphenbezeichnung: ${anchor}`);
 			}
-			const caption = cleanText(node.find('.sacht').first().text());
+			const captionNode = node.find('.sacht').first().clone();
+			captionNode.find('a[href*="#fn"], a[name^="fr"]').remove();
+			const caption = cleanText(captionNode.text());
 			const labelPattern = number.replace(/\s+/g, '\\s+');
 			const text = bodyText($, node)
-				.replace(new RegExp(`^§{1,2}\\.?\\s*${labelPattern}\\.?\\s*`, 'i'), '')
+				.replace(new RegExp(`^(?:§{1,2}|Art)\\.?\\s*${labelPattern}\\.?\\s*`, 'i'), '')
 				.trim();
-			insert(provisions, number, `§ ${number}${caption ? ` – ${caption}` : ''}`, text, anchor);
+			insert(
+				provisions,
+				number,
+				`${namespace ? namespace + ' ' : ''}${kind === 'art' ? 'Art.' : '§'} ${number}${caption ? ` – ${caption}` : ''}`,
+				text,
+				anchor,
+				kind,
+				namespace
+			);
 		});
 	} else throw new Error(`Unbekannte Rechtsordnung: ${jurisdiction}`);
 

@@ -1,0 +1,363 @@
+[
+	{
+		"id": "ABGB-par-44",
+		"lawId": "ABGB",
+		"at": ["par:44"],
+		"li": ["EheG/art:1"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Begriff bzw. Wesen der Ehe. In LI ist das Eherecht im EheG geregelt; der aufgehobene ABGB-Sammelblock 44 bis 134 ist keine Entsprechung. Unterschiedliche Voraussetzungen und Rechtsfolgen bleiben fachlich zu prüfen.",
+		"hashes": {
+			"at": {
+				"par:44": "3fc7db509ae297b56f919122826e877ad77ff4ae6110497e7200ede0615c828e"
+			},
+			"li": {
+				"EheG/art:1": "505f234970a2b5d099ce5a6bf0790d425d7e7e23ffcc163af77a33dff604672d"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=44&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1974020000#art:1"
+		]
+	},
+	{
+		"id": "ABGB-par-90",
+		"lawId": "ABGB",
+		"at": ["par:90"],
+		"li": ["EheG/art:43"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Eheliche Gemeinschaft, Treue und Beistand. LI Art. 43 deckt nicht alle Teilregelungen des österreichischen § 90 ab; Vergleich nur des gemeinsamen Regelungsgegenstands.",
+		"hashes": {
+			"at": {
+				"par:90": "c03c117d21200fff94efa615e40df31ead4c1e85a75afc92804e94cbb922b195"
+			},
+			"li": {
+				"EheG/art:43": "4e0ca2cee19c2e519b19f1570b1f89ef1c7397645db3fc2174e1b50a5f6d1683"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=90&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1974020000#art:43"
+		]
+	},
+	{
+		"id": "ABGB-par-138",
+		"lawId": "ABGB",
+		"at": ["par:138"],
+		"li": ["par:137b"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Kindeswohl und dessen Kriterien. Die Kriterien sind unterschiedlich gegliedert und inhaltlich nicht deckungsgleich.",
+		"hashes": {
+			"at": {
+				"par:138": "227add5c0feae0bf0cdb6898924626b7c984877ffcf0f5b7a5af9b1d151abc5c"
+			},
+			"li": {
+				"par:137b": "5292294d945d19fa0898963c06e0590ae5401338abfcf1a7e50bbb170f2d9c35"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=138&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1003001000#par:137b"
+		]
+	},
+	{
+		"id": "ABGB-par-158",
+		"lawId": "ABGB",
+		"at": ["par:158"],
+		"li": ["par:144"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Inhalt der Obsorge: Pflege, Erziehung, Vermögensverwaltung und Vertretung. Die österreichische Norm enthält weitere Einzelheiten; LI § 158 ist aufgehoben.",
+		"hashes": {
+			"at": {
+				"par:158": "5c126cc574682c41ca35000080c48067fbb557dda4d77944e96da6a727561145"
+			},
+			"li": {
+				"par:144": "00ab9fdca461d567ee55d5ab8b29f6a2b2c7a2d8f8034e492f39d8f58335e981"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=158&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1003001000#par:144"
+		]
+	},
+	{
+		"id": "ABGB-par-186+par-187",
+		"lawId": "ABGB",
+		"at": ["par:186", "par:187"],
+		"li": ["par:177a"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Persönliche Kontakte: österreichische Grundsatz- und Ausführungsnorm gemeinsam gegenüber LI § 177a. Der LI-Text betrifft insbesondere den nicht obsorgeberechtigten Elternteil und enthält zusätzliche Regelungen; keine vollständige Gleichwertigkeit.",
+		"hashes": {
+			"at": {
+				"par:186": "2f83bf1bb954ffe4339afa2338696f482def09e47c5c0d99f0a89e73d10782b2",
+				"par:187": "f2fe32cf7aa31c3167ff2bc5906a97d832fed434bd525733f8b4c0b41584dbea"
+			},
+			"li": {
+				"par:177a": "64cc60f7691159516c01e43dfea0e6d329b8ac1c2e90075e11b2c90ebabf77c5"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=186&FassungVom=2026-12-03",
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=187&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1003001000#par:177a"
+		]
+	},
+	{
+		"id": "ABGB-par-214",
+		"lawId": "ABGB",
+		"at": ["par:214"],
+		"li": ["par:150"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Gerichtliche Überwachung bzw. Rechnungslegung über das Kindesvermögen; Voraussetzungen, Umfang und Ausnahmen weichen ab.",
+		"hashes": {
+			"at": {
+				"par:214": "238afc252f9ef9556a03161209f2f5df7a70933292981ceaf5722f17072f6f01"
+			},
+			"li": {
+				"par:150": "669f671d1f175386e300929cbf79c07a805de1191253a2621c94bf5c6dd1398e"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=214&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1003001000#par:150"
+		]
+	},
+	{
+		"id": "ABGB-par-268",
+		"lawId": "ABGB",
+		"at": ["par:268"],
+		"li": [],
+		"relation": "unresolved",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Keine quellengeprüfte direkte Entsprechung freigegeben: AT regelt gesetzliche Erwachsenenvertretung; LI § 268 betrifft ein Rechtsmittel des Vormunds. Die liechtensteinische Sachwalterschaft ist fachlich gesondert zu beurteilen.",
+		"hashes": {
+			"at": {
+				"par:268": "59e0ad4d7ed6e8ade586d6a56839635480c46f8c676eea8f8b6398e6d0381ff5"
+			},
+			"li": {}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=268&FassungVom=2026-12-03"
+		]
+	},
+	{
+		"id": "ABGB-par-284",
+		"lawId": "ABGB",
+		"at": ["par:284"],
+		"li": ["par:275"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Änderung und Beendigung der Kuratel; LI § 275 erfasst zugleich Sachwalterschaft. Sachlicher Vergleich mit unterschiedlichem Anwendungsbereich.",
+		"hashes": {
+			"at": {
+				"par:284": "d553ce0d2c4583200d55310c68d4f6b223e16c990bf01ca069842f3f438d8569"
+			},
+			"li": {
+				"par:275": "1802b9e4ecc525b24738a5c6bd10d748b479c174448079d6e532837549825713"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=284&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1003001000#par:275"
+		]
+	},
+	{
+		"id": "ZPO-par-19",
+		"lawId": "ZPO",
+		"at": ["par:19"],
+		"li": ["par:19"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Nebenintervention und Prozesshandlungen des Intervenienten. Abweichende Fassungen und Umfang; altertümliche Schreibweisen dürfen die Zuordnung nicht verhindern.",
+		"hashes": {
+			"at": {
+				"par:19": "285dc52758f8bb98363a0590ff718777ed66339f8d77b3f265198e4d8554166d"
+			},
+			"li": {
+				"par:19": "d5649d3f5e3ed7ddbc1716968284478aa810f9c31cb1da9b3bc776a46cb06abc"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001699&Paragraf=19&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1912009001#par:19"
+		]
+	},
+	{
+		"id": "StPO-par-246",
+		"lawId": "StPO",
+		"at": ["par:246"],
+		"li": ["par:194"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Reihenfolge der Beweisaufnahme nach Vernehmung des Angeklagten. LI § 194 entspricht nur einem Teil der umfangreicheren österreichischen Regelung.",
+		"hashes": {
+			"at": {
+				"par:246": "0bbc9d9d12ff754cdd9ec50f5772d18d3e986ab535d919b2a462c76fc5786f09"
+			},
+			"li": {
+				"par:194": "d21c97ee00d43abf70ca6963df624f3fb9ec608a64f400d839565079d85d9cc3"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=246&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1988062000#par:194"
+		]
+	},
+	{
+		"id": "StPO-par-247",
+		"lawId": "StPO",
+		"at": ["par:247"],
+		"li": ["par:195"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Einzelne Vernehmung von Zeugen und Sachverständigen in der Hauptverhandlung. Belehrung und Beeidigung unterscheiden sich deutlich.",
+		"hashes": {
+			"at": {
+				"par:247": "979cf2ae115038e38877c7c633e710c65833b726983a837e75047e018d34a928"
+			},
+			"li": {
+				"par:195": "e149fc04c5f44ccffcac800f9ef1ac71f70cf0382ca7ebcc2891ab170537d872"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=247&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1988062000#par:195"
+		]
+	},
+	{
+		"id": "StPO-par-398",
+		"lawId": "StPO",
+		"at": ["par:398"],
+		"li": ["par:246"],
+		"relation": "parallel",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Beginn der Rechtswirkungen eines Strafurteils mit Rechtskraft; unterschiedliche Paragraphennummern.",
+		"hashes": {
+			"at": {
+				"par:398": "c19cab1c217c86815afe9a702be4ffdd30af3c97bc0d61b05237cb0370015aff"
+			},
+			"li": {
+				"par:246": "f8fabf446886383c6a0fbb195521382c55d2ea4ebefce6f8d3c0119de4f25e41"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=398&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1988062000#par:246"
+		]
+	},
+	{
+		"id": "StGB-par-153b",
+		"lawId": "StGB",
+		"at": ["par:153b"],
+		"li": ["par:153a"],
+		"relation": "parallel",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Förderungsmissbrauch. Die Nummer ist verschoben; insbesondere Währungs- und Wertgrenzen unterscheiden sich.",
+		"hashes": {
+			"at": {
+				"par:153b": "2154971bd95314a675aee96a19de199dae0f8e215b68e6936ea26a8c867f7127"
+			},
+			"li": {
+				"par:153a": "e0100266c9ddf5f1ae55520190d2972ea77baa421f1ff381d6b0b1fecd89f6d1"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=153b&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1988037000#par:153a"
+		]
+	},
+	{
+		"id": "StGB-par-220b",
+		"lawId": "StGB",
+		"at": ["par:220b"],
+		"li": ["par:220"],
+		"relation": "partial",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Tätigkeitsverbot; Voraussetzungen, Reichweite und Dauer weichen ab.",
+		"hashes": {
+			"at": {
+				"par:220b": "209f2ec200e1ed193d7de4c22780dfe754f0610ddd3f1059324a49eccf49821e"
+			},
+			"li": {
+				"par:220": "9d0a55282575287ad2b40a08d8b08fa7810897170c1214f7054219ab540e576f"
+			}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=220b&FassungVom=2026-12-03",
+			"https://www.gesetze.li/konso/html/1988037000#par:220"
+		]
+	},
+	{
+		"id": "StGB-par-153a",
+		"lawId": "StGB",
+		"at": ["par:153a"],
+		"li": [],
+		"relation": "unresolved",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Keine quellengeprüfte direkte Entsprechung freigegeben. LI § 153a betrifft Förderungsmissbrauch, nicht Geschenkannahme durch Machthaber. Andere Korruptionstatbestände dürfen nicht als deckungsgleiche Entsprechung eingesetzt werden.",
+		"hashes": {
+			"at": {
+				"par:153a": "4cb983bec85992f91c3c311a4e3e68f8803d62d0f5524a685a8ca74bb8728229"
+			},
+			"li": {}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=153a&FassungVom=2026-12-03"
+		]
+	},
+	{
+		"id": "StGB-par-219",
+		"lawId": "StGB",
+		"at": ["par:219"],
+		"li": [],
+		"relation": "unresolved",
+		"checkedAt": "2026-12-03",
+		"verification": "source-text-inspection",
+		"legalApproval": "pending",
+		"note": "Keine quellengeprüfte direkte Entsprechung freigegeben. LI § 219 betrifft pornographische Darstellungen Minderjähriger; LI § 218 Exhibitionismus. Beide sind andere Tatbestände als die österreichische Ankündigung zur Herbeiführung unzüchtigen Verkehrs.",
+		"hashes": {
+			"at": {
+				"par:219": "4c7be3e88ef5dad8d2eb744024320ac9e181dcb15c5812a4a0f2f19514da7452"
+			},
+			"li": {}
+		},
+		"sources": [
+			"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=219&FassungVom=2026-12-03"
+		]
+	}
+]
