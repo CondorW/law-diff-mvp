@@ -1,0 +1,2833 @@
+{
+	"version": 1,
+	"policy": "whole-word-positive-list; preserve unknown and ambiguous variants",
+	"protectedWords": [
+		"maß",
+		"maße",
+		"masse",
+		"maßen",
+		"massen",
+		"buße",
+		"bußen",
+		"busse",
+		"bussen",
+		"weiß",
+		"weiss",
+		"weiße",
+		"weisse",
+		"weißen",
+		"weissen",
+		"floß",
+		"floss",
+		"floße",
+		"flosse",
+		"floßen",
+		"flossen",
+		"heißt",
+		"heisst",
+		"heißen",
+		"heissen"
+	],
+	"groups": [
+		{
+			"canonical": "abfluss",
+			"variants": ["abfluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abschliessen",
+			"variants": ["abschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abschliessend",
+			"variants": ["abschließend"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abschliessenden",
+			"variants": ["abschließenden"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abschliessung",
+			"variants": ["abschließung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abschluss",
+			"variants": ["abschluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "abzuschliessen",
+			"variants": ["abzuschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "anerbieten",
+			"variants": ["anerbiethen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "angeboten",
+			"variants": ["angebothen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "angebotene",
+			"variants": ["angebothene"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "angebotenen",
+			"variants": ["angebothenen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "angemäss",
+			"variants": ["angemäß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "angepasst",
+			"variants": ["angepaßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "anlass",
+			"variants": ["anlaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "anschliessen",
+			"variants": ["anschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "anschluss",
+			"variants": ["anschluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "anteil",
+			"variants": ["antheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "anteile",
+			"variants": ["antheile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "anteilen",
+			"variants": ["antheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "anteiles",
+			"variants": ["antheiles"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "anteils",
+			"variants": ["antheils"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "anzuschliessen",
+			"variants": ["anzuschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausmass",
+			"variants": ["ausmaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausmasses",
+			"variants": ["ausmaßes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessen",
+			"variants": ["ausschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessend",
+			"variants": ["ausschließend"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessende",
+			"variants": ["ausschließende"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessenden",
+			"variants": ["ausschließenden"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliesslich",
+			"variants": ["ausschließlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessliche",
+			"variants": ["ausschließliche"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliesslichen",
+			"variants": ["ausschließlichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliesst",
+			"variants": ["ausschließt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessung",
+			"variants": ["ausschließung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessungsgrund",
+			"variants": ["ausschließungsgrund"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschliessungsgründe",
+			"variants": ["ausschließungsgründe"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausschluss",
+			"variants": ["ausschluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausser",
+			"variants": ["außer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserdem",
+			"variants": ["außerdem"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergerichtlich",
+			"variants": ["außergerichtlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergerichtliche",
+			"variants": ["außergerichtliche"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergerichtlichen",
+			"variants": ["außergerichtlichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergerichtlicher",
+			"variants": ["außergerichtlicher"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergewöhnlich",
+			"variants": ["außergewöhnlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergewöhnliche",
+			"variants": ["außergewöhnliche"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "aussergewöhnlichen",
+			"variants": ["außergewöhnlichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserhalb",
+			"variants": ["außerhalb"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserordentlich",
+			"variants": ["außerordentlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserordentliche",
+			"variants": ["außerordentliche"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserordentlichen",
+			"variants": ["außerordentlichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ausserstande",
+			"variants": ["außerstande"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "auszuschliessen",
+			"variants": ["auszuschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "bei",
+			"variants": ["bey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beide",
+			"variants": ["beyde"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beiden",
+			"variants": ["beyden"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beider",
+			"variants": ["beyder"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beides",
+			"variants": ["beydes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beigelegt",
+			"variants": ["beygelegt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beigemessen",
+			"variants": ["beygemessen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beigesetzten",
+			"variants": ["beygesetzten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beim",
+			"variants": ["beym"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beistand",
+			"variants": ["beystand"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beistandes",
+			"variants": ["beystandes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beistände",
+			"variants": ["beystände"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beitrag",
+			"variants": ["beytrag"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beitrage",
+			"variants": ["beytrage"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beitragen",
+			"variants": ["beytragen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beiträge",
+			"variants": ["beyträge"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "belässt",
+			"variants": ["beläßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beschliessen",
+			"variants": ["beschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beschluss",
+			"variants": ["beschluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beschlusses",
+			"variants": ["beschlußes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beschlussfassung",
+			"variants": ["beschlußfassung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beschlussfassungen",
+			"variants": ["beschlußfassungen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "beteiligen",
+			"variants": ["betheiligen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligt",
+			"variants": ["betheiligt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligte",
+			"variants": ["betheiligte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligten",
+			"variants": ["betheiligten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligter",
+			"variants": ["betheiligter"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligung",
+			"variants": ["betheiligung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beteiligungen",
+			"variants": ["betheiligungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilen",
+			"variants": ["beurtheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilt",
+			"variants": ["beurtheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilte",
+			"variants": ["beurtheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilten",
+			"variants": ["beurtheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilung",
+			"variants": ["beurtheilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "beurteilungen",
+			"variants": ["beurtheilungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "bewusst",
+			"variants": ["bewußt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "bewusste",
+			"variants": ["bewußte"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "bewussten",
+			"variants": ["bewußten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "bloss",
+			"variants": ["bloß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "blosse",
+			"variants": ["bloße"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "blossen",
+			"variants": ["bloßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "blosser",
+			"variants": ["bloßer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "dabei",
+			"variants": ["dabey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "dargetan",
+			"variants": ["dargethan"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "dass",
+			"variants": ["daß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "drei",
+			"variants": ["drey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "dreissig",
+			"variants": ["dreißig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "eheschliessung",
+			"variants": ["eheschließung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "eigentum",
+			"variants": ["eigenthum"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentume",
+			"variants": ["eigenthume"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumes",
+			"variants": ["eigenthumes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentums",
+			"variants": ["eigenthums"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsklage",
+			"variants": ["eigenthumsklage"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsklagen",
+			"variants": ["eigenthumsklagen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsrecht",
+			"variants": ["eigenthumsrecht"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsrechte",
+			"variants": ["eigenthumsrechte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsrechten",
+			"variants": ["eigenthumsrechten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsrechtes",
+			"variants": ["eigenthumsrechtes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsrechts",
+			"variants": ["eigenthumsrechts"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentumsvorbehalt",
+			"variants": ["eigenthumsvorbehalt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümer",
+			"variants": ["eigenthümer"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümerin",
+			"variants": ["eigenthümerin"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümerinnen",
+			"variants": ["eigenthümerinnen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümern",
+			"variants": ["eigenthümern"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümers",
+			"variants": ["eigenthümers"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümlich",
+			"variants": ["eigenthümlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümliche",
+			"variants": ["eigenthümliche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümlichen",
+			"variants": ["eigenthümlichen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "eigentümlicher",
+			"variants": ["eigenthümlicher"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "einfluss",
+			"variants": ["einfluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "einflussnahme",
+			"variants": ["einflußnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "entschliessen",
+			"variants": ["entschließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "entschliesst",
+			"variants": ["entschließt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "entschliessung",
+			"variants": ["entschließung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "erfasst",
+			"variants": ["erfaßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "erfasste",
+			"variants": ["erfaßte"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "erfassten",
+			"variants": ["erfaßten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ergänzungsurteil",
+			"variants": ["ergänzungsurtheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "erlass",
+			"variants": ["erlaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "erlässt",
+			"variants": ["erläßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ermittlungsmassnahme",
+			"variants": ["ermittlungsmaßnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ermittlungsmassnahmen",
+			"variants": ["ermittlungsmaßnahmen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "erteilen",
+			"variants": ["ertheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "erteilt",
+			"variants": ["ertheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "erteilte",
+			"variants": ["ertheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "erteilten",
+			"variants": ["ertheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "erteilung",
+			"variants": ["ertheilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekution",
+			"variants": ["execution"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekutionen",
+			"variants": ["executionen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekutionsordnung",
+			"variants": ["executionsordnung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekutionstitel",
+			"variants": ["executionstitel"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekutionsverfahren",
+			"variants": ["executionsverfahren"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "exekutiv",
+			"variants": ["executiv"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "familienverhältnisse",
+			"variants": ["familien-verhältnisse"],
+			"categories": ["bindestrich"]
+		},
+		{
+			"canonical": "feilbietung",
+			"variants": ["feilbiethung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "fleiss",
+			"variants": ["fleiß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fleisses",
+			"variants": ["fleißes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fleissig",
+			"variants": ["fleißig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fliessen",
+			"variants": ["fließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fliesst",
+			"variants": ["fließt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fluss",
+			"variants": ["fluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fruchtniesser",
+			"variants": ["fruchtnießer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fruchtniessern",
+			"variants": ["fruchtnießern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fruchtniessers",
+			"variants": ["fruchtnießers"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "fruchtniessung",
+			"variants": ["fruchtnießung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gegenteil",
+			"variants": ["gegentheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gegenäusserung",
+			"variants": ["gegenäußerung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "geldwert",
+			"variants": ["geldwerth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "geldwerten",
+			"variants": ["geldwerthen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gemäss",
+			"variants": ["gemäß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gemüt",
+			"variants": ["gemüth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gemüte",
+			"variants": ["gemüthe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gemütes",
+			"variants": ["gemüthes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gemüts",
+			"variants": ["gemüths"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "geniessen",
+			"variants": ["genießen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "geniessende",
+			"variants": ["genießende"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "geniesst",
+			"variants": ["genießt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "genugtuung",
+			"variants": ["genugthuung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "genugtuungen",
+			"variants": ["genugthuungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "genuss",
+			"variants": ["genuß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gesetzmässig",
+			"variants": ["gesetzmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gesetzmässige",
+			"variants": ["gesetzmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gesetzmässigen",
+			"variants": ["gesetzmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gesetzmässiger",
+			"variants": ["gesetzmäßiger"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gesetzmässigkeit",
+			"variants": ["gesetzmäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "getan",
+			"variants": ["gethan"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "geteilt",
+			"variants": ["getheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "geteilte",
+			"variants": ["getheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "geteilten",
+			"variants": ["getheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gewalttätigkeit",
+			"variants": ["gewaltthätigkeit"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gewalttätigkeiten",
+			"variants": ["gewaltthätigkeiten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "gewerbsmässig",
+			"variants": ["gewerbsmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gewerbsmässige",
+			"variants": ["gewerbsmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gewerbsmässigen",
+			"variants": ["gewerbsmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gewusst",
+			"variants": ["gewußt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "gross",
+			"variants": ["groß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosse",
+			"variants": ["große"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosseltern",
+			"variants": ["großeltern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosselternpaar",
+			"variants": ["großelternpaar"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosselternpaare",
+			"variants": ["großelternpaare"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosselternpaares",
+			"variants": ["großelternpaares"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosselternteil",
+			"variants": ["großelternteil"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grosselternteile",
+			"variants": ["großelternteile"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grossem",
+			"variants": ["großem"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grossen",
+			"variants": ["großen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grösse",
+			"variants": ["größe"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grösser",
+			"variants": ["größer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grössere",
+			"variants": ["größere"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grösseren",
+			"variants": ["größeren"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grösste",
+			"variants": ["größte"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grössten",
+			"variants": ["größten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "grösster",
+			"variants": ["größter"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "hiebei",
+			"variants": ["hiebey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "hierbei",
+			"variants": ["hierbey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "höchstmass",
+			"variants": ["höchstmaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "höchstmasses",
+			"variants": ["höchstmaßes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "irrtum",
+			"variants": ["irrthum"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "irrtums",
+			"variants": ["irrthums"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "irrtümer",
+			"variants": ["irrthümer"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "irrtümlich",
+			"variants": ["irrthümlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "irrtümliche",
+			"variants": ["irrthümliche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "irrtümlichen",
+			"variants": ["irrthümlichen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "kaution",
+			"variants": ["caution"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "kautionen",
+			"variants": ["cautionen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "lässt",
+			"variants": ["läßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgabe",
+			"variants": ["maßgabe"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgebend",
+			"variants": ["maßgebend"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgebende",
+			"variants": ["maßgebende"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgebenden",
+			"variants": ["maßgebenden"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgebender",
+			"variants": ["maßgebender"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgeblich",
+			"variants": ["maßgeblich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgeblichem",
+			"variants": ["maßgeblichem"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgeblichen",
+			"variants": ["maßgeblichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massgeblicher",
+			"variants": ["maßgeblicher"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massnahme",
+			"variants": ["maßnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "massnahmen",
+			"variants": ["maßnahmen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mietrecht",
+			"variants": ["miethrecht"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietrechte",
+			"variants": ["miethrechte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietvertrag",
+			"variants": ["miethvertrag"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietvertrages",
+			"variants": ["miethvertrages"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietverträge",
+			"variants": ["miethverträge"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietverträgen",
+			"variants": ["miethverträgen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietzins",
+			"variants": ["miethzins"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietzinse",
+			"variants": ["miethzinse"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mietzinsen",
+			"variants": ["miethzinsen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mindestmass",
+			"variants": ["mindestmaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mindestmasses",
+			"variants": ["mindestmaßes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missachtet",
+			"variants": ["mißachtet"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missachtung",
+			"variants": ["mißachtung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missbrauch",
+			"variants": ["mißbrauch"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missbrauchen",
+			"variants": ["mißbrauchen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missbraucht",
+			"variants": ["mißbraucht"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "missbräuchlich",
+			"variants": ["mißbräuchlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "misshandelt",
+			"variants": ["mißhandelt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "misshandlung",
+			"variants": ["mißhandlung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "misshandlungen",
+			"variants": ["mißhandlungen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "miteigentümer",
+			"variants": ["miteigenthümer"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "miteigentümern",
+			"variants": ["miteigenthümern"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "miteigentümers",
+			"variants": ["miteigenthümers"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilen",
+			"variants": ["mittheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilt",
+			"variants": ["mittheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilte",
+			"variants": ["mittheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilten",
+			"variants": ["mittheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilung",
+			"variants": ["mittheilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mitteilungen",
+			"variants": ["mittheilungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "monat",
+			"variants": ["monath"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "monate",
+			"variants": ["monathe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "monaten",
+			"variants": ["monathen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "muss",
+			"variants": ["muß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "musste",
+			"variants": ["mußte"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mussten",
+			"variants": ["mußten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "musstest",
+			"variants": ["mußtest"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "musstet",
+			"variants": ["mußtet"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mutmasslich",
+			"variants": ["mutmaßlich"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mutmassliche",
+			"variants": ["mutmaßliche"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mutmasslichen",
+			"variants": ["mutmaßlichen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "mutwillensstrafe",
+			"variants": ["muthwillensstrafe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mutwillig",
+			"variants": ["muthwillig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mutwillige",
+			"variants": ["muthwillige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "mutwilligen",
+			"variants": ["muthwilligen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachlass",
+			"variants": ["nachlaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "nachteil",
+			"variants": ["nachtheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteile",
+			"variants": ["nachtheile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteilen",
+			"variants": ["nachtheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteiles",
+			"variants": ["nachtheiles"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteilig",
+			"variants": ["nachtheilig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteilige",
+			"variants": ["nachtheilige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteiligen",
+			"variants": ["nachtheiligen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteiliger",
+			"variants": ["nachtheiliger"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nachteils",
+			"variants": ["nachtheils"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "not",
+			"variants": ["noth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notfall",
+			"variants": ["nothfall"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notfalle",
+			"variants": ["nothfalle"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendig",
+			"variants": ["nothwendig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendige",
+			"variants": ["nothwendige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendigem",
+			"variants": ["nothwendigem"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendigen",
+			"variants": ["nothwendigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendiger",
+			"variants": ["nothwendiger"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendiges",
+			"variants": ["nothwendiges"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendigkeit",
+			"variants": ["nothwendigkeit"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "notwendigkeiten",
+			"variants": ["nothwendigkeiten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötig",
+			"variants": ["nöthig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötige",
+			"variants": ["nöthige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötigem",
+			"variants": ["nöthigem"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötigen",
+			"variants": ["nöthigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötiger",
+			"variants": ["nöthiger"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "nötiges",
+			"variants": ["nöthiges"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "ordnungsgemäss",
+			"variants": ["ordnungsgemäß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsgemässe",
+			"variants": ["ordnungsgemäße"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsgemässen",
+			"variants": ["ordnungsgemäßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsgemässer",
+			"variants": ["ordnungsgemäßer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsmässig",
+			"variants": ["ordnungsmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsmässige",
+			"variants": ["ordnungsmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsmässigen",
+			"variants": ["ordnungsmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ordnungsmässigkeit",
+			"variants": ["ordnungsmäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "privatrechte",
+			"variants": ["privat-rechte"],
+			"categories": ["bindestrich"]
+		},
+		{
+			"canonical": "prozess",
+			"variants": ["process", "proceß", "prozeß"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessakten",
+			"variants": ["prozeßakten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozesse",
+			"variants": ["processe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessen",
+			"variants": ["processen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozesses",
+			"variants": ["processes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessfähig",
+			"variants": ["processfähig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessfähige",
+			"variants": ["processfähige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessfähigen",
+			"variants": ["processfähigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessfähigkeit",
+			"variants": ["processfähigkeit", "prozeßfähigkeit"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessführung",
+			"variants": ["processführung", "prozeßführung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgegner",
+			"variants": ["processgegner"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgericht",
+			"variants": ["processgericht", "prozeßgericht"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgerichte",
+			"variants": ["processgerichte", "prozeßgerichte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgerichten",
+			"variants": ["processgerichten", "prozeßgerichten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgerichtes",
+			"variants": ["processgerichtes", "prozeßgerichtes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessgerichts",
+			"variants": ["processgerichts"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozesshandlung",
+			"variants": ["processhandlung", "prozeßhandlung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozesshandlungen",
+			"variants": ["processhandlungen", "prozeßhandlungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozesskosten",
+			"variants": ["processkosten", "prozeßkosten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessparteien",
+			"variants": ["processparteien"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessunfähig",
+			"variants": ["processunfähig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessunfähige",
+			"variants": ["processunfähige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessunfähigen",
+			"variants": ["processunfähigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessunfähigkeit",
+			"variants": ["processunfähigkeit"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "prozessvollmacht",
+			"variants": ["processvollmacht"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "rechtmässig",
+			"variants": ["rechtmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtmässige",
+			"variants": ["rechtmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtmässigen",
+			"variants": ["rechtmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtmässiger",
+			"variants": ["rechtmäßiger"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtmässiges",
+			"variants": ["rechtmäßiges"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtmässigkeit",
+			"variants": ["rechtmäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "rechtsteil",
+			"variants": ["rechtstheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "rechtsteile",
+			"variants": ["rechtstheile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "schliessen",
+			"variants": ["schließen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "schliesst",
+			"variants": ["schließt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "schluss",
+			"variants": ["schluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "schlussfolgerung",
+			"variants": ["schlußfolgerung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "schlussfolgerungen",
+			"variants": ["schlußfolgerungen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "schätzungswert",
+			"variants": ["schätzungswerth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "schätzungswerte",
+			"variants": ["schätzungswerthe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "sei",
+			"variants": ["sey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "sein",
+			"variants": ["seyn"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "sicherheitsmassnahme",
+			"variants": ["sicherheitsmaßnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sicherheitsmassnahmen",
+			"variants": ["sicherheitsmaßnahmen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sicherungsmassnahme",
+			"variants": ["sicherungsmaßnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sicherungsmassnahmen",
+			"variants": ["sicherungsmaßnahmen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sinngemäss",
+			"variants": ["sinngemäß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sinngemässe",
+			"variants": ["sinngemäße"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sinngemässen",
+			"variants": ["sinngemäßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sinngemässer",
+			"variants": ["sinngemäßer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "sinngemässes",
+			"variants": ["sinngemäßes"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "strasse",
+			"variants": ["straße"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "strassen",
+			"variants": ["straßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "strassenverkehr",
+			"variants": ["straßenverkehr"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "strassenverkehrs",
+			"variants": ["straßenverkehrs"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "strassenverkehrsordnung",
+			"variants": ["straßenverkehrsordnung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "tat",
+			"variants": ["that"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatbestand",
+			"variants": ["thatbestand"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatbestandes",
+			"variants": ["thatbestandes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatbestände",
+			"variants": ["thatbestände"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatbeständen",
+			"variants": ["thatbeständen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "taten",
+			"variants": ["thaten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsache",
+			"variants": ["thatsache"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsachen",
+			"variants": ["thatsachen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächlich",
+			"variants": ["thatsächlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächliche",
+			"variants": ["thatsächliche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächlichem",
+			"variants": ["thatsächlichem"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächlichen",
+			"variants": ["thatsächlichen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächlicher",
+			"variants": ["thatsächlicher"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tatsächliches",
+			"variants": ["thatsächliches"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teil",
+			"variants": ["theil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilbar",
+			"variants": ["theilbar"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilbare",
+			"variants": ["theilbare"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilbaren",
+			"variants": ["theilbaren"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teile",
+			"variants": ["theile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilen",
+			"variants": ["theilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teiles",
+			"variants": ["theiles"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilnehmer",
+			"variants": ["theilnehmer"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilnehmern",
+			"variants": ["theilnehmern"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilnehmers",
+			"variants": ["theilnehmers"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teils",
+			"variants": ["theils"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilung",
+			"variants": ["theilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilungen",
+			"variants": ["theilungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilurteil",
+			"variants": ["theilurtheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilweise",
+			"variants": ["theilweise"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilweisem",
+			"variants": ["theilweisem"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilweisen",
+			"variants": ["theilweisen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilweiser",
+			"variants": ["theilweiser"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "teilweises",
+			"variants": ["theilweises"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tier",
+			"variants": ["thier"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tiere",
+			"variants": ["thiere"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tieren",
+			"variants": ["thieren"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tieres",
+			"variants": ["thieres"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tiers",
+			"variants": ["thiers"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tue",
+			"variants": ["thue"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tuet",
+			"variants": ["thuet"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tun",
+			"variants": ["thun"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tunlich",
+			"variants": ["thunlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tunliche",
+			"variants": ["thunliche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tunlichen",
+			"variants": ["thunlichen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tut",
+			"variants": ["thut"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "täter",
+			"variants": ["thäter"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätern",
+			"variants": ["thätern"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "täters",
+			"variants": ["thäters"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätig",
+			"variants": ["thätig"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätige",
+			"variants": ["thätige"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätigen",
+			"variants": ["thätigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätigkeit",
+			"variants": ["thätigkeit"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "tätigkeiten",
+			"variants": ["thätigkeiten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "umfasst",
+			"variants": ["umfaßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "umstossen",
+			"variants": ["umstoßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "umzustossen",
+			"variants": ["umzustoßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unbewusst",
+			"variants": ["unbewußt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ungeteilt",
+			"variants": ["ungetheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "ungeteilte",
+			"variants": ["ungetheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "ungeteilten",
+			"variants": ["ungetheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "unrechtmässig",
+			"variants": ["unrechtmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unrechtmässige",
+			"variants": ["unrechtmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unrechtmässigen",
+			"variants": ["unrechtmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unrechtmässiger",
+			"variants": ["unrechtmäßiger"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unrechtmässigkeit",
+			"variants": ["unrechtmäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unterlässt",
+			"variants": ["unterläßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "untunlich",
+			"variants": ["unthunlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "unverhältnismässig",
+			"variants": ["unverhältnismäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unverhältnismässige",
+			"variants": ["unverhältnismäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unverhältnismässigen",
+			"variants": ["unverhältnismäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unverhältnismässiger",
+			"variants": ["unverhältnismäßiger"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "unverhältnismässigkeit",
+			"variants": ["unverhältnismäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "urgrosseltern",
+			"variants": ["urgroßeltern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "urteil",
+			"variants": ["urtheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteile",
+			"variants": ["urtheile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteilen",
+			"variants": ["urtheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteiles",
+			"variants": ["urtheiles"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteils",
+			"variants": ["urtheils"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteilsfällung",
+			"variants": ["urtheilsfällung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteilsspruch",
+			"variants": ["urtheilsspruch"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteilsspruches",
+			"variants": ["urtheilsspruches"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "urteilssprüche",
+			"variants": ["urtheilssprüche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "veranlasst",
+			"variants": ["veranlaßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verbot",
+			"variants": ["verboth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verbote",
+			"variants": ["verbothe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verboten",
+			"variants": ["verbothen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verbotene",
+			"variants": ["verbothene"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verbotenen",
+			"variants": ["verbothenen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verbotenes",
+			"variants": ["verbothenes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verbüssen",
+			"variants": ["verbüßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verbüsst",
+			"variants": ["verbüßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verbüssten",
+			"variants": ["verbüßten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verbüssung",
+			"variants": ["verbüßung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verfasst",
+			"variants": ["verfaßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vergrössern",
+			"variants": ["vergrößern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vergrössert",
+			"variants": ["vergrößert"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vergrösserten",
+			"variants": ["vergrößerten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verhältnismässig",
+			"variants": ["verhältnismäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verhältnismässige",
+			"variants": ["verhältnismäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verhältnismässigen",
+			"variants": ["verhältnismäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verhältnismässiger",
+			"variants": ["verhältnismäßiger"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verhältnismässigkeit",
+			"variants": ["verhältnismäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verlässt",
+			"variants": ["verläßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vermietet",
+			"variants": ["vermiethet"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermieteten",
+			"variants": ["vermietheten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermuten",
+			"variants": ["vermuthen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutet",
+			"variants": ["vermuthet"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermuteten",
+			"variants": ["vermutheten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutlich",
+			"variants": ["vermuthlich"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutliche",
+			"variants": ["vermuthliche"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutlichen",
+			"variants": ["vermuthlichen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutung",
+			"variants": ["vermuthung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vermutungen",
+			"variants": ["vermuthungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verschluss",
+			"variants": ["verschluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verstoss",
+			"variants": ["verstoß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verstossen",
+			"variants": ["verstoßen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verstösse",
+			"variants": ["verstöße"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verstösst",
+			"variants": ["verstößt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verteidigen",
+			"variants": ["vertheidigen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidiger",
+			"variants": ["vertheidiger"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigern",
+			"variants": ["vertheidigern"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigers",
+			"variants": ["vertheidigers"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigt",
+			"variants": ["vertheidigt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigung",
+			"variants": ["vertheidigung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigungen",
+			"variants": ["vertheidigungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigungsmittel",
+			"variants": ["vertheidigungsmittel"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigungsrecht",
+			"variants": ["vertheidigungsrecht"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteidigungsrechte",
+			"variants": ["vertheidigungsrechte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteilen",
+			"variants": ["vertheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteilung",
+			"variants": ["vertheilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verteilungen",
+			"variants": ["vertheilungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vertragschliessenden",
+			"variants": ["vertragschließenden"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "verurteilen",
+			"variants": ["verurtheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilt",
+			"variants": ["verurtheilt"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilte",
+			"variants": ["verurtheilte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilten",
+			"variants": ["verurtheilten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilter",
+			"variants": ["verurtheilter"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilung",
+			"variants": ["verurtheilung"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "verurteilungen",
+			"variants": ["verurtheilungen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "veräusserer",
+			"variants": ["veräußerer"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräussern",
+			"variants": ["veräußern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräussert",
+			"variants": ["veräußert"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräusserte",
+			"variants": ["veräußerte"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräusserten",
+			"variants": ["veräußerten"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräusserung",
+			"variants": ["veräußerung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "veräusserungen",
+			"variants": ["veräußerungen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vorlass",
+			"variants": ["vorlaß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vorschuss",
+			"variants": ["vorschuß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "vorteil",
+			"variants": ["vortheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vorteile",
+			"variants": ["vortheile"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vorteilen",
+			"variants": ["vortheilen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vorteiles",
+			"variants": ["vortheiles"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "vorteils",
+			"variants": ["vortheils"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wert",
+			"variants": ["werth"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "werte",
+			"variants": ["werthe"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "werten",
+			"variants": ["werthen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertes",
+			"variants": ["werthes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertlos",
+			"variants": ["werthlos"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertlose",
+			"variants": ["werthlose"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertlosen",
+			"variants": ["werthlosen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "werts",
+			"variants": ["werths"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertvoll",
+			"variants": ["werthvoll"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertvolle",
+			"variants": ["werthvolle"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wertvollen",
+			"variants": ["werthvollen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "wobei",
+			"variants": ["wobey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zeitpunkt",
+			"variants": ["zeitpunct"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zeitpunkte",
+			"variants": ["zeitpuncte"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zeitpunkten",
+			"variants": ["zeitpuncten"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zeitpunktes",
+			"variants": ["zeitpunctes"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zeitpunkts",
+			"variants": ["zeitpuncts"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zession",
+			"variants": ["cession"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zessionar",
+			"variants": ["cessionar"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zessionare",
+			"variants": ["cessionare"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zessionarin",
+			"variants": ["cessionarin"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zessionars",
+			"variants": ["cessionars"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zessionen",
+			"variants": ["cessionen"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "ziffermässig",
+			"variants": ["ziffermäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "ziffernmässig",
+			"variants": ["ziffernmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zufluss",
+			"variants": ["zufluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zugestossenen",
+			"variants": ["zugestoßenen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zulässt",
+			"variants": ["zuläßt"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zuschuss",
+			"variants": ["zuschuß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zwangsmassnahme",
+			"variants": ["zwangsmaßnahme"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zwangsmassnahmen",
+			"variants": ["zwangsmaßnahmen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zweckmässig",
+			"variants": ["zweckmäßig"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zweckmässige",
+			"variants": ["zweckmäßige"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zweckmässigen",
+			"variants": ["zweckmäßigen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zweckmässigkeit",
+			"variants": ["zweckmäßigkeit"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "zwei",
+			"variants": ["zwey"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "zwischenurteil",
+			"variants": ["zwischenurtheil"],
+			"categories": ["historisch"]
+		},
+		{
+			"canonical": "äussere",
+			"variants": ["äußere"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "äusseren",
+			"variants": ["äußeren"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "äussern",
+			"variants": ["äußern"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "äusserung",
+			"variants": ["äußerung"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "äusserungen",
+			"variants": ["äußerungen"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "überfluss",
+			"variants": ["überfluß"],
+			"categories": ["at-li"]
+		},
+		{
+			"canonical": "überlässt",
+			"variants": ["überläßt"],
+			"categories": ["at-li"]
+		}
+	]
+}

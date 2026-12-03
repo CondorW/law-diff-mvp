@@ -28,7 +28,14 @@ export interface LawParagraph {
 	textAt: string;
 	textLi: string;
 	diffHtml: string;
-	stats: { addedWords: number; deletedWords: number; isIdentical: boolean };
+	stats: {
+		addedWords: number;
+		deletedWords: number;
+		isIdentical: boolean;
+		isOriginalIdentical: boolean;
+		ignoredSpellingVariants: number;
+		ignoredParagraphMarkers: number;
+	};
 	match: {
 		status: 'candidate' | 'unmatched' | 'source_checked' | 'review_required' | 'stale';
 		method: 'hybrid' | 'source_checked' | null;

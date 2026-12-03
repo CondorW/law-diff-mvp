@@ -2,8 +2,9 @@ import DiffMatchPatch from 'diff-match-patch';
 import { hash } from './provisions.js';
 import { rankCandidates, selectMatches } from './matching.js';
 import { resolveEvidence } from './evidence.js';
+import { tokenizeDiff, DIFF_RULES_HASH } from './diff-normalization.js';
 
-export const COMPARISON_VERSION = 4;
+export const COMPARISON_VERSION = 5;
 const escapeHtml = (text) =>
 	text
 		.replace(/&/g, '&amp;')
@@ -13,46 +14,79 @@ const escapeHtml = (text) =>
 		.replace(/'/g, '&#39;');
 
 export function diffTexts(textAt, textLi) {
+	const left = tokenizeDiff(textAt),
+		right = tokenizeDiff(textLi);
+	const keys = [...new Set([...left, ...right].map((token) => token.key))];
+	if (keys.length > 60000) throw new Error('Bestimmung überschreitet das sichere Diff-Limit.');
+	const ids = new Map(keys.map((key, i) => [key, String.fromCharCode(i + 1)]));
+	const encode = (tokens) => tokens.map((token) => ids.get(token.key)).join('');
 	const dmp = new DiffMatchPatch();
-	// Diff whole words (including their whitespace), preserving exact source spelling.
-	const tokens = [
-		...new Set(
-			[...textAt.matchAll(/\s+|[^\s]+/gu), ...textLi.matchAll(/\s+|[^\s]+/gu)].map((m) => m[0])
-		)
-	];
-	if (tokens.length > 60000) throw new Error('Bestimmung überschreitet das sichere Diff-Limit.');
-	const ids = new Map(tokens.map((token, i) => [token, String.fromCharCode(i + 1)]));
-	const encode = (text) =>
-		(text.match(/\s+|[^\s]+/gu) ?? []).map((token) => ids.get(token)).join('');
-	const diffs = dmp.diff_main(encode(textAt), encode(textLi), false);
-	let addedWords = 0;
-	let deletedWords = 0;
+	const diffs = dmp.diff_main(encode(left), encode(right), false);
+	let ai = 0,
+		bi = 0,
+		addedWords = 0,
+		deletedWords = 0,
+		ignoredSpellingVariants = 0,
+		ignoredParagraphMarkers = 0;
+	let hasDifference = false;
+	const countWords = (tokens) =>
+		tokens.filter((t) => ['word', 'number', 'marker'].includes(t.kind)).length;
 	const diffHtml = diffs
 		.map(([op, encoded]) => {
-			const text = encoded
-				.split('')
-				.map((char) => tokens[char.charCodeAt(0) - 1])
-				.join('');
-			const count = (text.match(/\S+/gu) ?? []).length;
-			const safe = escapeHtml(text);
+			const length = encoded.length;
+			if (op === 0) {
+				const a = left.slice(ai, ai + length),
+					b = right.slice(bi, bi + length);
+				for (let i = 0; i < length; i++)
+					if (a[i].raw !== b[i].raw) {
+						if (a[i].kind === 'marker') ignoredParagraphMarkers++;
+						else if (a[i].kind === 'word') ignoredSpellingVariants++;
+					}
+				ai += length;
+				bi += length;
+				// Keep the LI original in neutral segments. Both full originals remain in their columns.
+				return '<span>' + escapeHtml(b.map((t) => t.raw).join('')) + '</span>';
+			}
+			hasDifference = true;
 			if (op === -1) {
-				deletedWords += count;
-				return `<del class="text-red-300 line-through decoration-red-200/50 transition-all duration-300 group-hover:text-red-600 group-hover:decoration-red-400">${safe}</del>`;
+				const removed = left.slice(ai, ai + length);
+				ai += length;
+				deletedWords += countWords(removed);
+				return (
+					'<del class="text-red-300 line-through decoration-red-200/50 transition-all duration-300 group-hover:text-red-600 group-hover:decoration-red-400">' +
+					escapeHtml(removed.map((t) => t.raw).join('')) +
+					'</del>'
+				);
 			}
-			if (op === 1) {
-				addedWords += count;
-				return `<ins class="bg-green-50 text-green-900 border-b-[2px] border-green-400 no-underline font-medium">${safe}</ins>`;
-			}
-			return `<span>${safe}</span>`;
+			const added = right.slice(bi, bi + length);
+			bi += length;
+			addedWords += countWords(added);
+			return (
+				'<ins class="bg-green-50 text-green-900 border-b-[2px] border-green-400 no-underline font-medium">' +
+				escapeHtml(added.map((t) => t.raw).join('')) +
+				'</ins>'
+			);
 		})
 		.join('');
-	return { diffHtml, stats: { addedWords, deletedWords, isIdentical: textAt === textLi } };
+	if (ai !== left.length || bi !== right.length)
+		throw new Error('Diff hat nicht alle Quellzeichen verarbeitet.');
+	return {
+		diffHtml,
+		stats: {
+			addedWords,
+			deletedWords,
+			isIdentical: !hasDifference,
+			isOriginalIdentical: textAt === textLi,
+			ignoredSpellingVariants,
+			ignoredParagraphMarkers
+		}
+	};
 }
 
 export function compareLaw(config, at, li, previous = null) {
 	const rules = config.correspondences ?? [];
 	const comparisonHash = hash(
-		JSON.stringify([COMPARISON_VERSION, config.matchStrategy, at, li, rules])
+		JSON.stringify([COMPARISON_VERSION, DIFF_RULES_HASH, config.matchStrategy, at, li, rules])
 	);
 	if (previous?.comparisonHash === comparisonHash)
 		return { id: config.id, title: config.title, paragraphs: previous.paragraphs, comparisonHash };
@@ -82,14 +116,24 @@ export function compareLaw(config, at, li, previous = null) {
 		for (const p of right) usedLi.add(p.key);
 		const textAt = joined(left),
 			textLi = joined(right);
-		const inputHash = hash(JSON.stringify([COMPARISON_VERSION, textAt, textLi]));
+		const inputHash = hash(JSON.stringify([COMPARISON_VERSION, DIFF_RULES_HASH, textAt, textLi]));
 		const old = previousRows.get(id);
 		const diff =
 			left.length && right.length
 				? old?.inputHash === inputHash
 					? { diffHtml: old.diffHtml, stats: old.stats }
 					: diffTexts(textAt, textLi)
-				: { diffHtml: '', stats: { addedWords: 0, deletedWords: 0, isIdentical: false } };
+				: {
+						diffHtml: '',
+						stats: {
+							addedWords: 0,
+							deletedWords: 0,
+							isIdentical: false,
+							isOriginalIdentical: false,
+							ignoredSpellingVariants: 0,
+							ignoredParagraphMarkers: 0
+						}
+					};
 		const candidates = (a ? (rankings.get(a.key) ?? []) : [])
 			.filter((c) => c.score >= 0.32)
 			.slice(0, 3)

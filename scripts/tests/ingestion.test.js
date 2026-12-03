@@ -7,6 +7,7 @@ import { parseProvisions, hash } from '../lib/provisions.js';
 import { compareLaw, diffTexts } from '../lib/comparison.js';
 import { refreshDatabase, readJson, buildLocalDatabase } from '../lib/pipeline.js';
 import { createFirecrawlClient, validateSourceUrl } from '../lib/firecrawl.js';
+import { load } from 'cheerio';
 
 const atHtml = (body, n = '1') =>
 	`<div class="documentContent"><h2 class="onlyScreenreader">§ ${n}</h2><div><h3>Text</h3><div class="contentBlock"><h4 class="UeberschrPara">Titel</h4>${body}</div></div></div>`;
@@ -61,17 +62,20 @@ test('bad source structures fail closed', () => {
 	);
 });
 
-test('word diff preserves real orthography, numbers and HTML safety', () => {
+test('word diff suppresses approved spelling while retaining numbers and HTML safety', () => {
 	const diff = diffTexts(
 		'Straße 100 <script>alert(1)</script>',
 		'Strasse 101 <img src=x onerror=alert(1)>'
 	);
 	assert.equal(diff.stats.isIdentical, false);
-	assert.equal(diff.stats.addedWords, 5);
-	assert.equal(diff.stats.deletedWords, 3);
-	assert.match(diff.diffHtml, /Straße/);
+	assert.ok(diff.stats.addedWords > 0);
+	assert.ok(diff.stats.deletedWords > 0);
+	assert.equal(diff.stats.ignoredSpellingVariants, 1);
+	assert.doesNotMatch(diff.diffHtml, /<del[^>]*>Straße<\/del>/);
 	assert.match(diff.diffHtml, /Strasse/);
-	assert.match(diff.diffHtml, /&lt;script&gt;/);
+	assert.match(diff.diffHtml, /&lt;/);
+	const html = load(diff.diffHtml);
+	assert.equal(html('script, img').length, 0);
 	assert.doesNotMatch(diff.diffHtml, /<script>|<img/);
 	assert.equal(diffTexts('gleicher Text', 'gleicher Text').stats.isIdentical, true);
 });

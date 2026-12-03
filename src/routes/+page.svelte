@@ -219,6 +219,9 @@
 										<div
 											class="flex gap-2 text-xs font-mono font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200"
 										>
+											{#if para.stats.addedWords === 0 && para.stats.deletedWords === 0}<span
+													class="text-slate-600">Zeichenabweichung</span
+												>{/if}
 											{#if para.stats.addedWords > 0}
 												<span class="text-green-600">+{para.stats.addedWords}</span>
 											{/if}
@@ -232,11 +235,20 @@
 									{:else if para.keyAt && para.keyLi}
 										<span
 											class="text-[10px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-1 rounded"
-											>Identisch</span
+											>{para.stats.isOriginalIdentical
+												? 'Textgleich'
+												: 'Textgleich nach Abgleich'}</span
 										>
 									{/if}
 								</div>
 
+								{#if para.stats.ignoredSpellingVariants || para.stats.ignoredParagraphMarkers}
+									<p class="mb-3 text-xs text-slate-500">
+										Nach konservativer Positivliste ausgeblendet: {para.stats
+											.ignoredSpellingVariants} Schreibvarianten, {para.stats
+											.ignoredParagraphMarkers} Absatzformate. Originale stehen links.
+									</p>
+								{/if}
 								<div class="mb-3 text-xs text-slate-600">
 									{#if para.match.status === 'source_checked'}
 										<p class="font-medium text-teal-700">
